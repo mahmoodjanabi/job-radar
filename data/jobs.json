@@ -16564,5 +16564,59 @@
    "prefilter": "no title/domain keyword"
   },
   "first_seen_at": "2026-11-28T07:41:26.896Z"
+ },
+ "e1d150af3df74761861ba287072c2521895734b1": {
+  "id": "e1d150af3df74761861ba287072c2521895734b1",
+  "source": "adzuna",
+  "external_id": "5980871154",
+  "url": "https://www.adzuna.com/land/ad/5980871154?se=uNic52Xr8RGdZ4VJeE2E6Q&utm_medium=api&utm_source=53549fa7&v=4DDBC72B8A06D3FEC9C665516DF59ED81911A353",
+  "title": "NP / Cardiology - Interventional / California / Locum tenens / Locums NP-Interventional Cardiology Job in Arkansas Job",
+  "company": "Hayman Daugherty Associates, Inc",
+  "location": "Union Hill, Nevada County",
+  "remote": null,
+  "salary_min": 243475,
+  "salary_max": 243475,
+  "posted_at": "2026-11-27T10:43:16.000Z",
+  "score": 0,
+  "verdict": {
+   "prefilter": "no title/domain keyword"
+  },
+  "first_seen_at": "2026-11-28T19:57:34.183Z"
+ },
+ "bd82a8d6507b5fe682e2934d6bdc43a1e7d1f2cb": {
+  "id": "bd82a8d6507b5fe682e2934d6bdc43a1e7d1f2cb",
+  "source": "adzuna",
+  "external_id": "5981813600",
+  "url": "https://www.adzuna.com/details/5981813600?utm_medium=api&utm_source=53549fa7",
+  "title": "Commercial HVAC Project Manager",
+  "company": "Gpac",
+  "location": "Sacramento, Sacramento County",
+  "remote": null,
+  "salary_min": 75000,
+  "salary_max": 120000,
+  "posted_at": "2026-11-28T08:23:07.000Z",
+  "score": 0,
+  "verdict": {
+   "prefilter": "location \"Sacramento, Sacramento County\" not CA/remote"
+  },
+  "first_seen_at": "2026-11-28T19:57:34.183Z"
+ },
+ "4e851c4328e35ff4abd03db28ad5d21ed89380e4": {
+  "id": "4e851c4328e35ff4abd03db28ad5d21ed89380e4",
+  "source": "adzuna",
+  "external_id": "5981813570",
+  "url": "https://www.adzuna.com/details/5981813570?utm_medium=api&utm_source=53549fa7",
+  "title": "Commercial HVAC Project Manager",
+  "company": "Gpac",
+  "location": "Sacramento, Sacramento County",
+  "remote": null,
+  "salary_min": 75000,
+  "salary_max": 120000,
+  "posted_at": "2026-11-28T08:23:07.000Z",
+  "score": 0,
+  "verdict": {
+   "prefilter": "location \"Sacramento, Sacramento County\" not CA/remote"
+  },
+  "first_seen_at": "2026-11-28T19:57:34.183Z"
  }
 }
