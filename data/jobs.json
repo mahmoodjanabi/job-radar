@@ -16618,5 +16618,41 @@
    "prefilter": "location \"Sacramento, Sacramento County\" not CA/remote"
   },
   "first_seen_at": "2026-11-28T19:57:34.183Z"
+ },
+ "a18390e47b2fe4c352911e53959ac5a14e9f2fae": {
+  "id": "a18390e47b2fe4c352911e53959ac5a14e9f2fae",
+  "source": "adzuna",
+  "external_id": "5982792076",
+  "url": "https://www.adzuna.com/land/ad/5982792076?se=kvPiPTPs8RGv7veKqAY-_g&utm_medium=api&utm_source=53549fa7&v=A12C2F782FEDB8007FA96B650B842CDA2D10DA7C",
+  "title": "Local OR (Operating Room) RN (Registered Nurse) in Marysville, CA - 1230298L",
+  "company": "Medical Solutions",
+  "location": "Marysville, Yuba County",
+  "remote": null,
+  "salary_min": 42326,
+  "salary_max": 42326,
+  "posted_at": "2026-11-29T13:07:51.000Z",
+  "score": 0,
+  "verdict": {
+   "prefilter": "no title/domain keyword"
+  },
+  "first_seen_at": "2026-11-29T20:27:24.500Z"
+ },
+ "0637dc5b7c5d7e141e882fbb876d7db3d7a72f66": {
+  "id": "0637dc5b7c5d7e141e882fbb876d7db3d7a72f66",
+  "source": "adzuna",
+  "external_id": "5982491465",
+  "url": "https://www.adzuna.com/details/5982491465?utm_medium=api&utm_source=53549fa7",
+  "title": "Full-Time Clinical Social Worker (LCSW) - Remote School Setting",
+  "company": "BayCare Mental and Behavioral Center",
+  "location": "Elk Grove, Sacramento County",
+  "remote": null,
+  "salary_min": 75000,
+  "salary_max": 100000,
+  "posted_at": "2026-11-29T03:36:05.000Z",
+  "score": 0,
+  "verdict": {
+   "prefilter": "no title/domain keyword"
+  },
+  "first_seen_at": "2026-11-29T20:27:24.500Z"
  }
 }
