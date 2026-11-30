@@ -16654,5 +16654,41 @@
    "prefilter": "no title/domain keyword"
   },
   "first_seen_at": "2026-11-29T20:27:24.500Z"
+ },
+ "c67dd84922aeb55faff9eb6bd5c1c29cbbd93ff8": {
+  "id": "c67dd84922aeb55faff9eb6bd5c1c29cbbd93ff8",
+  "source": "adzuna",
+  "external_id": "5982776212",
+  "url": "https://www.adzuna.com/land/ad/5982776212?se=Tm8_R5Xs8RGPKfIUkWfQjg&utm_medium=api&utm_source=53549fa7&v=5997D96E1813B67C96851EE5EA6781FB30275A8D",
+  "title": "Local ICU (Intensive Care Unit) RN (Registered Nurse) in Sacramento, CA - 1196536L",
+  "company": "Medical Solutions",
+  "location": "Sacramento, Sacramento County",
+  "remote": null,
+  "salary_min": 48932,
+  "salary_max": 48932,
+  "posted_at": "2026-11-29T13:01:11.000Z",
+  "score": 0,
+  "verdict": {
+   "prefilter": "no title/domain keyword"
+  },
+  "first_seen_at": "2026-11-30T08:09:10.670Z"
+ },
+ "e875887f5a7ddb651af1a03f305c52101c297415": {
+  "id": "e875887f5a7ddb651af1a03f305c52101c297415",
+  "source": "adzuna",
+  "external_id": "5976767532",
+  "url": "https://www.adzuna.com/land/ad/5976767532?se=Tm8_R5Xs8RGPKfIUkWfQjg&utm_medium=api&utm_source=53549fa7&v=8815E6A70D484B7BA0863F835000F97ABC96FE58",
+  "title": "Local Med Surg (Medical Surgical) RN (Registered Nurse) in Marysville, KS - 1228797L",
+  "company": "Medical Solutions",
+  "location": "Marysville, Yuba County",
+  "remote": null,
+  "salary_min": 53204,
+  "salary_max": 53204,
+  "posted_at": "2026-11-24T00:41:36.000Z",
+  "score": 0,
+  "verdict": {
+   "prefilter": "no title/domain keyword"
+  },
+  "first_seen_at": "2026-11-30T08:09:10.670Z"
  }
 }
