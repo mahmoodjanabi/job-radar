@@ -16690,5 +16690,59 @@
    "prefilter": "no title/domain keyword"
   },
   "first_seen_at": "2026-11-30T08:09:10.670Z"
+ },
+ "6b97fd003a18ba5425802d7d8e6f697a12ddc0ed": {
+  "id": "6b97fd003a18ba5425802d7d8e6f697a12ddc0ed",
+  "source": "workday:sutterhealth",
+  "external_id": "R-147955",
+  "url": "https://sutterhealth.wd1.myworkdayjobs.com/en-US/SH/job/Roseville/Nuclear-Medicine-Technologist_R-147955-1",
+  "title": "Nuclear Medicine Technologist",
+  "company": "Sutter Health",
+  "location": "Roseville",
+  "remote": null,
+  "salary_min": 160222,
+  "salary_max": 224286,
+  "posted_at": "2026-11-30T00:00:00.000Z",
+  "score": 0,
+  "verdict": {
+   "prefilter": "no title/domain keyword"
+  },
+  "first_seen_at": "2026-12-01T01:54:09.996Z"
+ },
+ "57dcf9a848081493ebd48509853d1dcead311d52": {
+  "id": "57dcf9a848081493ebd48509853d1dcead311d52",
+  "source": "workday:sutterhealth",
+  "external_id": "R-147145",
+  "url": "https://sutterhealth.wd1.myworkdayjobs.com/en-US/SH/job/Roseville/Mammography-Technologist_R-147145",
+  "title": "Mammography Technologist",
+  "company": "Sutter Health",
+  "location": "Roseville",
+  "remote": null,
+  "salary_min": 133806,
+  "salary_max": 187325,
+  "posted_at": "2026-11-30T00:00:00.000Z",
+  "score": 0,
+  "verdict": {
+   "prefilter": "no title/domain keyword"
+  },
+  "first_seen_at": "2026-12-01T01:54:09.996Z"
+ },
+ "d0755b66bd8865930149df2cbfc9cb5a207bf888": {
+  "id": "d0755b66bd8865930149df2cbfc9cb5a207bf888",
+  "source": "workday:sutterhealth",
+  "external_id": "R-148013",
+  "url": "https://sutterhealth.wd1.myworkdayjobs.com/en-US/SH/job/Sacramento/Transfer---Referral-Specialist-II_R-148013",
+  "title": "Transfer & Referral Specialist II",
+  "company": "Sutter Health",
+  "location": "Sacramento",
+  "remote": true,
+  "salary_min": 58240,
+  "salary_max": 109325,
+  "posted_at": "2026-11-30T00:00:00.000Z",
+  "score": 0,
+  "verdict": {
+   "prefilter": "no title/domain keyword"
+  },
+  "first_seen_at": "2026-12-01T01:54:09.996Z"
  }
 }
