@@ -16744,5 +16744,167 @@
    "prefilter": "no title/domain keyword"
   },
   "first_seen_at": "2026-12-01T01:54:09.996Z"
+ },
+ "a1075a10b9b8349dcbea87df6483b9e7928b5fc4": {
+  "id": "a1075a10b9b8349dcbea87df6483b9e7928b5fc4",
+  "source": "adzuna",
+  "external_id": "5984878135",
+  "url": "https://www.adzuna.com/land/ad/5984878135?se=THuPwvXt8RGTPshBeuvjLQ&utm_medium=api&utm_source=53549fa7&v=747B64E381ACE0C6CF38514C8954A6F803446BAE",
+  "title": "Travel Nurse RN - Pediatric Intensive Care Unit - $3,763 per week in Roseville, CA",
+  "company": "TravelNurseSource",
+  "location": "Roseville, Placer County",
+  "remote": null,
+  "salary_min": 0,
+  "salary_max": 195676,
+  "posted_at": "2026-12-01T11:01:01.000Z",
+  "score": 0,
+  "verdict": {
+   "prefilter": "no title/domain keyword"
+  },
+  "first_seen_at": "2026-12-02T02:12:36.305Z"
+ },
+ "c16a93408bd9a245a9bddc94f57527e1e1a09b42": {
+  "id": "c16a93408bd9a245a9bddc94f57527e1e1a09b42",
+  "source": "workday:sutterhealth",
+  "external_id": "R-146645",
+  "url": "https://sutterhealth.wd1.myworkdayjobs.com/en-US/SH/job/Auburn/Unit-Secretary-Nursing-Assistant--Surgical-Acute_R-146645",
+  "title": "Unit Secretary/Nursing Assistant, Surgical Acute",
+  "company": "Sutter Health",
+  "location": "Auburn",
+  "remote": null,
+  "salary_min": 60237,
+  "salary_max": 73362,
+  "posted_at": "2026-12-01T00:00:00.000Z",
+  "score": 0,
+  "verdict": {
+   "prefilter": "no title/domain keyword"
+  },
+  "first_seen_at": "2026-12-02T02:12:36.305Z"
+ },
+ "c968a8c1f0b322b1b14012c611edb111ea9fa10f": {
+  "id": "c968a8c1f0b322b1b14012c611edb111ea9fa10f",
+  "source": "workday:sutterhealth",
+  "external_id": "R-146652",
+  "url": "https://sutterhealth.wd1.myworkdayjobs.com/en-US/SH/job/Auburn/Unit-Secretary-Nursing-Assistant--Surgical-Acute_R-146652",
+  "title": "Unit Secretary/Nursing Assistant, Surgical Acute",
+  "company": "Sutter Health",
+  "location": "Auburn",
+  "remote": null,
+  "salary_min": 60237,
+  "salary_max": 73362,
+  "posted_at": "2026-12-01T00:00:00.000Z",
+  "score": 0,
+  "verdict": {
+   "prefilter": "no title/domain keyword"
+  },
+  "first_seen_at": "2026-12-02T02:12:36.305Z"
+ },
+ "caca799d66e5d888ecf5f14c76f455f63e64c0a1": {
+  "id": "caca799d66e5d888ecf5f14c76f455f63e64c0a1",
+  "source": "workday:sutterhealth",
+  "external_id": "R-146649",
+  "url": "https://sutterhealth.wd1.myworkdayjobs.com/en-US/SH/job/Auburn/Unit-Secretary-Nursing-Assistant--Surgical-Acute_R-146649",
+  "title": "Unit Secretary/Nursing Assistant, Surgical Acute",
+  "company": "Sutter Health",
+  "location": "Auburn",
+  "remote": null,
+  "salary_min": 60237,
+  "salary_max": 73362,
+  "posted_at": "2026-12-01T00:00:00.000Z",
+  "score": 0,
+  "verdict": {
+   "prefilter": "no title/domain keyword"
+  },
+  "first_seen_at": "2026-12-02T02:12:36.305Z"
+ },
+ "b830539fcd20745281820ff3c123de0db9e4279f": {
+  "id": "b830539fcd20745281820ff3c123de0db9e4279f",
+  "source": "workday:sutterhealth",
+  "external_id": "R-146480",
+  "url": "https://sutterhealth.wd1.myworkdayjobs.com/en-US/SH/job/Sacramento/Cardiac-Sonographer--Adult-and-Pediatric_R-146480",
+  "title": "Cardiac Sonographer, Adult and Pediatric",
+  "company": "Sutter Health",
+  "location": "Sacramento",
+  "remote": null,
+  "salary_min": 155750,
+  "salary_max": 218046,
+  "posted_at": "2026-12-01T00:00:00.000Z",
+  "score": 0,
+  "verdict": {
+   "prefilter": "no title/domain keyword"
+  },
+  "first_seen_at": "2026-12-02T02:12:36.305Z"
+ },
+ "5dd597e948ef0c6586b8f610d7ec30145dc91b57": {
+  "id": "5dd597e948ef0c6586b8f610d7ec30145dc91b57",
+  "source": "workday:sutterhealth",
+  "external_id": "R-147106",
+  "url": "https://sutterhealth.wd1.myworkdayjobs.com/en-US/SH/job/Roseville/Radiologic-Technologist_R-147106",
+  "title": "Radiologic Technologist",
+  "company": "Sutter Health",
+  "location": "Roseville",
+  "remote": null,
+  "salary_min": 122845,
+  "salary_max": 149760,
+  "posted_at": "2026-12-01T00:00:00.000Z",
+  "score": 0,
+  "verdict": {
+   "prefilter": "no title/domain keyword"
+  },
+  "first_seen_at": "2026-12-02T02:12:36.305Z"
+ },
+ "9c4baae0f788647257d481235a604ce800bbbd35": {
+  "id": "9c4baae0f788647257d481235a604ce800bbbd35",
+  "source": "workday:sutterhealth",
+  "external_id": "R-145990",
+  "url": "https://sutterhealth.wd1.myworkdayjobs.com/en-US/SH/job/Sacramento/Unit-Secretary---Nursing-Assistant--High-Risk-Maternity_R-145990-1",
+  "title": "Unit Secretary / Nursing Assistant, High Risk Maternity",
+  "company": "Sutter Health",
+  "location": "Sacramento",
+  "remote": null,
+  "salary_min": 62462,
+  "salary_max": 87443,
+  "posted_at": "2026-12-01T00:00:00.000Z",
+  "score": 0,
+  "verdict": {
+   "prefilter": "no title/domain keyword"
+  },
+  "first_seen_at": "2026-12-02T02:12:36.305Z"
+ },
+ "795ce2b517cf601927a70ab296a414e5fd8198d4": {
+  "id": "795ce2b517cf601927a70ab296a414e5fd8198d4",
+  "source": "workday:sutterhealth",
+  "external_id": "R-147782",
+  "url": "https://sutterhealth.wd1.myworkdayjobs.com/en-US/SH/job/Auburn/Sterile-Processing-Technician_R-147782",
+  "title": "Sterile Processing Technician",
+  "company": "Sutter Health",
+  "location": "Auburn",
+  "remote": null,
+  "salary_min": 65915,
+  "salary_max": 80288,
+  "posted_at": "2026-12-01T00:00:00.000Z",
+  "score": 0,
+  "verdict": {
+   "prefilter": "no title/domain keyword"
+  },
+  "first_seen_at": "2026-12-02T02:12:36.305Z"
+ },
+ "857815d75be8b10149e50f4dd63d57c4d0fa4174": {
+  "id": "857815d75be8b10149e50f4dd63d57c4d0fa4174",
+  "source": "workday:sutterhealth",
+  "external_id": "R-147783",
+  "url": "https://sutterhealth.wd1.myworkdayjobs.com/en-US/SH/job/Auburn/Sterile-Processing-Technician_R-147783",
+  "title": "Sterile Processing Technician",
+  "company": "Sutter Health",
+  "location": "Auburn",
+  "remote": null,
+  "salary_min": 65915,
+  "salary_max": 80288,
+  "posted_at": "2026-12-01T00:00:00.000Z",
+  "score": 0,
+  "verdict": {
+   "prefilter": "no title/domain keyword"
+  },
+  "first_seen_at": "2026-12-02T02:12:36.305Z"
  }
 }
