@@ -17026,5 +17026,95 @@
    ]
   },
   "first_seen_at": "2026-12-03T07:05:14.101Z"
+ },
+ "605f5b337026de0cb0d97cdaed7ba7f74ffa67fb": {
+  "id": "605f5b337026de0cb0d97cdaed7ba7f74ffa67fb",
+  "source": "adzuna",
+  "external_id": "5988248907",
+  "url": "https://www.adzuna.com/details/5988248907?utm_medium=api&utm_source=53549fa7",
+  "title": "Architect II",
+  "company": "HGA",
+  "location": "Sacramento, Sacramento County",
+  "remote": null,
+  "salary_min": 129661,
+  "salary_max": 129661,
+  "posted_at": "2026-12-03T11:13:56.000Z",
+  "score": 0,
+  "verdict": {
+   "prefilter": "location \"Sacramento, Sacramento County\" not CA/remote"
+  },
+  "first_seen_at": "2026-12-04T07:51:49.023Z"
+ },
+ "d9ee2309022233be688abe8e0b22980f539513dc": {
+  "id": "d9ee2309022233be688abe8e0b22980f539513dc",
+  "source": "adzuna",
+  "external_id": "5988237471",
+  "url": "https://www.adzuna.com/land/ad/5988237471?se=ztNDf7fv8RGWNuw6zNybcw&utm_medium=api&utm_source=53549fa7&v=CD90F03AAEBB1C40ECB1111EB943FA9AC362B734",
+  "title": "Travel Nurse RN - Cardiovascular Operating Room - $2,660 per week in Roseville, CA",
+  "company": "TravelNurseSource",
+  "location": "Roseville, Placer County",
+  "remote": null,
+  "salary_min": 0,
+  "salary_max": 138320,
+  "posted_at": "2026-12-03T11:09:30.000Z",
+  "score": 0,
+  "verdict": {
+   "prefilter": "no title/domain keyword"
+  },
+  "first_seen_at": "2026-12-04T07:51:49.023Z"
+ },
+ "2995b6400bb6531c23b8d14a3b196d8472ca146b": {
+  "id": "2995b6400bb6531c23b8d14a3b196d8472ca146b",
+  "source": "adzuna",
+  "external_id": "5987873514",
+  "url": "https://www.adzuna.com/land/ad/5987873514?se=ztNDf7fv8RGWNuw6zNybcw&utm_medium=api&utm_source=53549fa7&v=85168F4951028E7906CD7ABE2A4E9B9CA5D444D5",
+  "title": "Revenue Cycle Charge Services Consulting Solution Lead",
+  "company": "Oracle",
+  "location": "Sacramento, Sacramento County",
+  "remote": null,
+  "salary_min": 132877,
+  "salary_max": 132877,
+  "posted_at": "2026-12-03T07:56:45.000Z",
+  "score": 0,
+  "verdict": {
+   "prefilter": "no title/domain keyword"
+  },
+  "first_seen_at": "2026-12-04T07:51:49.023Z"
+ },
+ "b7a4639af2200e6806177879849be9b968019c52": {
+  "id": "b7a4639af2200e6806177879849be9b968019c52",
+  "source": "adzuna",
+  "external_id": "5987873249",
+  "url": "https://www.adzuna.com/land/ad/5987873249?se=ztNDf7fv8RGWNuw6zNybcw&utm_medium=api&utm_source=53549fa7&v=FC696155C29BCC6558F0E64D6AC2A8BB2978CF2D",
+  "title": "Oracle Health Federal Testing Integration Architect",
+  "company": "Oracle",
+  "location": "Sacramento, Sacramento County",
+  "remote": null,
+  "salary_min": 132415,
+  "salary_max": 132415,
+  "posted_at": "2026-12-03T07:56:41.000Z",
+  "score": 0,
+  "verdict": {
+   "prefilter": "location \"Sacramento, Sacramento County\" not CA/remote"
+  },
+  "first_seen_at": "2026-12-04T07:51:49.023Z"
+ },
+ "3487a17cd5d3399f4609a1c1087592161af17045": {
+  "id": "3487a17cd5d3399f4609a1c1087592161af17045",
+  "source": "adzuna",
+  "external_id": "5988315149",
+  "url": "https://www.adzuna.com/details/5988315149?utm_medium=api&utm_source=53549fa7",
+  "title": "PMO Lead (Hybrid, CA)",
+  "company": "Gainwell Technologies LLC",
+  "location": "Roseville, Placer County",
+  "remote": null,
+  "salary_min": 99987,
+  "salary_max": 99987,
+  "posted_at": "2026-12-03T12:17:56.000Z",
+  "score": 0,
+  "verdict": {
+   "prefilter": "no title/domain keyword"
+  },
+  "first_seen_at": "2026-12-04T07:51:49.023Z"
  }
 }
