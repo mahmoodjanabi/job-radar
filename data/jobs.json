@@ -17116,5 +17116,125 @@
    "prefilter": "no title/domain keyword"
   },
   "first_seen_at": "2026-12-04T07:51:49.023Z"
+ },
+ "3b1b06946630e91a935fde5bd33ece97e4df4741": {
+  "id": "3b1b06946630e91a935fde5bd33ece97e4df4741",
+  "source": "adzuna",
+  "external_id": "5989699175",
+  "url": "https://www.adzuna.com/land/ad/5989699175?se=UKr-gSPw8RGXQbu6L4orWw&utm_medium=api&utm_source=53549fa7&v=64270951B3F16A3818BD4AEBF1A47A67FCA1315A",
+  "title": "Home Health Physical Therapist / PT ($15K Sign-On!)",
+  "company": "Mission Healthcare",
+  "location": "Sacramento, Sacramento County",
+  "remote": null,
+  "salary_min": 135200,
+  "salary_max": 156000,
+  "posted_at": "2026-12-04T09:24:18.000Z",
+  "score": 0,
+  "verdict": {
+   "prefilter": "no title/domain keyword"
+  },
+  "first_seen_at": "2026-12-04T20:45:31.256Z"
+ },
+ "4063df9d387157c33ae7c944b79aef85e4fcb8d9": {
+  "id": "4063df9d387157c33ae7c944b79aef85e4fcb8d9",
+  "source": "adzuna",
+  "external_id": "5989572454",
+  "url": "https://www.adzuna.com/land/ad/5989572454?se=UKr-gSPw8RGXQbu6L4orWw&utm_medium=api&utm_source=53549fa7&v=DAA48D58E52FEF999E36CA1E4F6AC9DA314C97C6",
+  "title": "NP / Cardiology - Interventional / California / Locum tenens / Locums NP-Interventional Cardiology Job in Arkansas Job",
+  "company": "Hayman Daugherty Associates, Inc",
+  "location": "Union Hill, Nevada County",
+  "remote": null,
+  "salary_min": 243475,
+  "salary_max": 243475,
+  "posted_at": "2026-12-04T08:00:40.000Z",
+  "score": 0,
+  "verdict": {
+   "prefilter": "no title/domain keyword"
+  },
+  "first_seen_at": "2026-12-04T20:45:31.256Z"
+ },
+ "411e807bc1d33101055201a03cbdd76830b617da": {
+  "id": "411e807bc1d33101055201a03cbdd76830b617da",
+  "source": "adzuna",
+  "external_id": "5989566069",
+  "url": "https://www.adzuna.com/land/ad/5989566069?se=UKr-gSPw8RGXQbu6L4orWw&utm_medium=api&utm_source=53549fa7&v=5718C4FF075DD98E1C9845891D01F2AE6C119F16",
+  "title": "Senior Data Engineer",
+  "company": "Humana",
+  "location": "Sacramento, Sacramento County",
+  "remote": null,
+  "salary_min": 132386,
+  "salary_max": 132386,
+  "posted_at": "2026-12-04T07:55:55.000Z",
+  "score": 0,
+  "verdict": {
+   "prefilter": "no title/domain keyword"
+  },
+  "first_seen_at": "2026-12-04T20:45:31.256Z"
+ },
+ "14300f9660f33636d801afe3b7b599ba8b27afdd": {
+  "id": "14300f9660f33636d801afe3b7b599ba8b27afdd",
+  "source": "adzuna",
+  "external_id": "5989565359",
+  "url": "https://www.adzuna.com/land/ad/5989565359?se=juXYgyPw8RGd66TepZIIPg&utm_medium=api&utm_source=53549fa7&v=B4B0F5A1423F344A2E063194144A87AAACAECBA4",
+  "title": "Network/Systems Architect (Remote)",
+  "company": "GovCIO",
+  "location": "Sacramento, Sacramento County",
+  "remote": null,
+  "salary_min": 175682,
+  "salary_max": 175682,
+  "posted_at": "2026-12-04T07:55:03.000Z",
+  "score": 0,
+  "verdict": {
+   "prefilter": "no title/domain keyword"
+  },
+  "first_seen_at": "2026-12-04T20:45:31.256Z"
+ },
+ "6074682ab8c3e004c7492d62ddf1ba27bc0a246c": {
+  "id": "6074682ab8c3e004c7492d62ddf1ba27bc0a246c",
+  "source": "adzuna",
+  "external_id": "5989561982",
+  "url": "https://www.adzuna.com/land/ad/5989561982?se=juXYgyPw8RGd66TepZIIPg&utm_medium=api&utm_source=53549fa7&v=6F593328F8CE4E814D90402E2DAE43E9ED08C3FA",
+  "title": "Creative Operations & Traffic Control Consultant",
+  "company": "Deloitte",
+  "location": "Sacramento, Sacramento County",
+  "remote": null,
+  "salary_min": 79096,
+  "salary_max": 79096,
+  "posted_at": "2026-12-04T07:52:43.000Z",
+  "score": 0,
+  "verdict": {
+   "prefilter": "no title/domain keyword"
+  },
+  "first_seen_at": "2026-12-04T20:45:31.256Z"
+ },
+ "bae23d303065342776e78a9fe5691538ebd8bd3f": {
+  "id": "bae23d303065342776e78a9fe5691538ebd8bd3f",
+  "source": "adzuna",
+  "external_id": "5989563594",
+  "url": "https://www.adzuna.com/land/ad/5989563594?se=juXYgyPw8RGd66TepZIIPg&utm_medium=api&utm_source=53549fa7&v=B9C0C4E1F926173250DC1E589CD1782400B0A715",
+  "title": "Senior Technical Project Manager",
+  "company": "Eliassen Group",
+  "location": "Sacramento, Sacramento County",
+  "remote": null,
+  "salary_min": 124110,
+  "salary_max": 124110,
+  "posted_at": "2026-12-04T07:53:52.000Z",
+  "score": 15,
+  "verdict": {
+   "role_fit": "excluded",
+   "work_mode": "remote",
+   "location_ok": true,
+   "salary_ok": true,
+   "salary_note": "$124,110",
+   "seniority": "senior",
+   "score": 15,
+   "summary": "Senior Technical Project Manager for healthcare technology initiatives—excluded because role is IT/technology program management, not healthcare facility or medical equipment planning.",
+   "concerns": [
+    "healthcare IT/technology focus",
+    "broad North America portfolio suggests strategy-level rather than design/planning",
+    "insufficient detail to confirm medical equipment or facility planning involvement"
+   ]
+  },
+  "first_seen_at": "2026-12-04T20:45:31.256Z"
  }
 }
