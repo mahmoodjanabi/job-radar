@@ -17236,5 +17236,221 @@
    ]
   },
   "first_seen_at": "2026-12-04T20:45:31.256Z"
+ },
+ "86744096dbc4faf327b30f54a6979562659563cf": {
+  "id": "86744096dbc4faf327b30f54a6979562659563cf",
+  "source": "adzuna",
+  "external_id": "5991090309",
+  "url": "https://www.adzuna.com/land/ad/5991090309?se=iMxu3Onw8RGvDfwcHhAW6w&utm_medium=api&utm_source=53549fa7&v=9B19C3E7794E5931EEE2F76A76FEC9CC9987189C",
+  "title": "Oracle Health Federal Senior Testing Integration Architect",
+  "company": "Oracle",
+  "location": "Sacramento, Sacramento County",
+  "remote": null,
+  "salary_min": 132411,
+  "salary_max": 132411,
+  "posted_at": "2026-12-05T07:58:32.000Z",
+  "score": 0,
+  "verdict": {
+   "prefilter": "location \"Sacramento, Sacramento County\" not CA/remote"
+  },
+  "first_seen_at": "2026-12-05T20:24:39.937Z"
+ },
+ "4e36ddb00c10b476671731fc726bc46f81f54c1f": {
+  "id": "4e36ddb00c10b476671731fc726bc46f81f54c1f",
+  "source": "adzuna",
+  "external_id": "5991299026",
+  "url": "https://www.adzuna.com/land/ad/5991299026?se=Bq3O3Onw8RGhyeQxwmvaPQ&utm_medium=api&utm_source=53549fa7&v=47E44E4B3B2A09CE6A017CCF884CE090E29D35B5",
+  "title": "Travel Nurse RN - Cardiovascular Operating Room - $2,304 per week in Sacramento, CA",
+  "company": "TravelNurseSource",
+  "location": "Sacramento, Sacramento County",
+  "remote": null,
+  "salary_min": 0,
+  "salary_max": 119808,
+  "posted_at": "2026-12-05T11:10:59.000Z",
+  "score": 0,
+  "verdict": {
+   "prefilter": "no title/domain keyword"
+  },
+  "first_seen_at": "2026-12-05T20:24:39.937Z"
+ },
+ "6e1c69fd23cf678bb157567d70bd42ba05f81321": {
+  "id": "6e1c69fd23cf678bb157567d70bd42ba05f81321",
+  "source": "adzuna",
+  "external_id": "5991090456",
+  "url": "https://www.adzuna.com/land/ad/5991090456?se=Bq3O3Onw8RGhyeQxwmvaPQ&utm_medium=api&utm_source=53549fa7&v=8FAAC812F288D472C6BF75D2B84D8AAB753F39D1",
+  "title": "Principal Platform Software Engineer",
+  "company": "Oracle",
+  "location": "Sacramento, Sacramento County",
+  "remote": null,
+  "salary_min": 229404,
+  "salary_max": 229404,
+  "posted_at": "2026-12-05T07:58:37.000Z",
+  "score": 0,
+  "verdict": {
+   "prefilter": "no title/domain keyword"
+  },
+  "first_seen_at": "2026-12-05T20:24:39.937Z"
+ },
+ "f0f0fb7e40be9957ef82ef044ab635923b88dbfe": {
+  "id": "f0f0fb7e40be9957ef82ef044ab635923b88dbfe",
+  "source": "adzuna",
+  "external_id": "5991090229",
+  "url": "https://www.adzuna.com/land/ad/5991090229?se=Bq3O3Onw8RGhyeQxwmvaPQ&utm_medium=api&utm_source=53549fa7&v=C1DADCA9E7BDF264EC95785B0D48DD07EB945623",
+  "title": "Software Developer 5 - Digital Ambulance (IC5)",
+  "company": "Oracle",
+  "location": "Sacramento, Sacramento County",
+  "remote": null,
+  "salary_min": 157623,
+  "salary_max": 157623,
+  "posted_at": "2026-12-05T07:58:30.000Z",
+  "score": 0,
+  "verdict": {
+   "prefilter": "no title/domain keyword"
+  },
+  "first_seen_at": "2026-12-05T20:24:39.937Z"
+ },
+ "d84c95f4f7987f97955e6be6b067a802e278627a": {
+  "id": "d84c95f4f7987f97955e6be6b067a802e278627a",
+  "source": "adzuna",
+  "external_id": "5991083560",
+  "url": "https://www.adzuna.com/land/ad/5991083560?se=Bq3O3Onw8RGhyeQxwmvaPQ&utm_medium=api&utm_source=53549fa7&v=A3920FD3DE95808E0C435395BE5099D7324AF606",
+  "title": "Software Engineer",
+  "company": "Highmark Health",
+  "location": "Sacramento, Sacramento County",
+  "remote": null,
+  "salary_min": 153782,
+  "salary_max": 153782,
+  "posted_at": "2026-12-05T07:55:20.000Z",
+  "score": 0,
+  "verdict": {
+   "prefilter": "no title/domain keyword"
+  },
+  "first_seen_at": "2026-12-05T20:24:39.937Z"
+ },
+ "60d0fe8ddfdfa647ef5ac2c5fa466de61e3eec55": {
+  "id": "60d0fe8ddfdfa647ef5ac2c5fa466de61e3eec55",
+  "source": "adzuna",
+  "external_id": "5991091252",
+  "url": "https://www.adzuna.com/land/ad/5991091252?se=Thqp3unw8RGIcuhQ5mYYug&utm_medium=api&utm_source=53549fa7&v=0B675708E7D3BDAF53DA9C2E2CECCB94FDC5878B",
+  "title": "Program Manager",
+  "company": "Cardinal Health",
+  "location": "Sacramento, Sacramento County",
+  "remote": null,
+  "salary_min": 197727,
+  "salary_max": 197727,
+  "posted_at": "2026-12-05T07:59:45.000Z",
+  "score": 0,
+  "verdict": {
+   "prefilter": "no title/domain keyword"
+  },
+  "first_seen_at": "2026-12-05T20:24:39.937Z"
+ },
+ "1998322837dec1e73405a049628d9edbf905d6bc": {
+  "id": "1998322837dec1e73405a049628d9edbf905d6bc",
+  "source": "workday:sutterhealth",
+  "external_id": "R-148098",
+  "url": "https://sutterhealth.wd1.myworkdayjobs.com/en-US/SH/job/Roseville/Unit-Secretary---Nurse-Assistant--Clinical-Decision-Area_R-148098",
+  "title": "Unit Secretary / Nurse Assistant, Clinical Decision Area",
+  "company": "Sutter Health",
+  "location": "Roseville",
+  "remote": null,
+  "salary_min": 67226,
+  "salary_max": 81994,
+  "posted_at": "2026-12-04T00:00:00.000Z",
+  "score": 0,
+  "verdict": {
+   "prefilter": "no title/domain keyword"
+  },
+  "first_seen_at": "2026-12-05T20:24:39.937Z"
+ },
+ "6bcb8d4b8327bae3e32b2f575b9c59ca5c2d2f88": {
+  "id": "6bcb8d4b8327bae3e32b2f575b9c59ca5c2d2f88",
+  "source": "workday:sutterhealth",
+  "external_id": "R-148095",
+  "url": "https://sutterhealth.wd1.myworkdayjobs.com/en-US/SH/job/Roseville/Unit-Secretary---Nurse-Assistant--Clinical-Decision-Area_R-148095",
+  "title": "Unit Secretary / Nurse Assistant, Clinical Decision Area",
+  "company": "Sutter Health",
+  "location": "Roseville",
+  "remote": null,
+  "salary_min": 67226,
+  "salary_max": 81994,
+  "posted_at": "2026-12-04T00:00:00.000Z",
+  "score": 0,
+  "verdict": {
+   "prefilter": "no title/domain keyword"
+  },
+  "first_seen_at": "2026-12-05T20:24:39.937Z"
+ },
+ "0b40d9c263e279c2d28bdf063c2cc27183433ee8": {
+  "id": "0b40d9c263e279c2d28bdf063c2cc27183433ee8",
+  "source": "workday:sutterhealth",
+  "external_id": "R-140292",
+  "url": "https://sutterhealth.wd1.myworkdayjobs.com/en-US/SH/job/Roseville/Unit-Secretary---Nurse-Assistant--Surgical-Acute_R-140292",
+  "title": "Unit Secretary / Nurse Assistant, Surgical Acute",
+  "company": "Sutter Health",
+  "location": "Roseville",
+  "remote": null,
+  "salary_min": 67226,
+  "salary_max": 81994,
+  "posted_at": "2026-12-04T00:00:00.000Z",
+  "score": 0,
+  "verdict": {
+   "prefilter": "no title/domain keyword"
+  },
+  "first_seen_at": "2026-12-05T20:24:39.937Z"
+ },
+ "ce65ee7093994a1ff585b784806493c9c0d77dcf": {
+  "id": "ce65ee7093994a1ff585b784806493c9c0d77dcf",
+  "source": "workday:sutterhealth",
+  "external_id": "R-148112",
+  "url": "https://sutterhealth.wd1.myworkdayjobs.com/en-US/SH/job/Roseville/Medical-Assistant-II--Internal-Medicine_R-148112",
+  "title": "Medical Assistant II, Internal Medicine",
+  "company": "Sutter Health",
+  "location": "Roseville",
+  "remote": null,
+  "salary_min": 60902,
+  "salary_max": 85259,
+  "posted_at": "2026-12-04T00:00:00.000Z",
+  "score": 0,
+  "verdict": {
+   "prefilter": "no title/domain keyword"
+  },
+  "first_seen_at": "2026-12-05T20:24:39.937Z"
+ },
+ "d881d997e07d03b7a8dc93ffe4bc5bce9190a1fe": {
+  "id": "d881d997e07d03b7a8dc93ffe4bc5bce9190a1fe",
+  "source": "workday:sutterhealth",
+  "external_id": "R-148658",
+  "url": "https://sutterhealth.wd1.myworkdayjobs.com/en-US/SH/job/Roseville/Clinical-Nurse-Specialist--CNS--RN---Neonatal-ICU_R-148658-1",
+  "title": "Clinical Nurse Specialist (CNS, RN), Neonatal ICU",
+  "company": "Sutter Health",
+  "location": "Roseville",
+  "remote": null,
+  "salary_min": 112020,
+  "salary_max": 156823,
+  "posted_at": "2026-12-04T00:00:00.000Z",
+  "score": 0,
+  "verdict": {
+   "prefilter": "no title/domain keyword"
+  },
+  "first_seen_at": "2026-12-05T20:24:39.937Z"
+ },
+ "d9c8ac5c1c9c3cb0280e344c2b90eb4036101a9b": {
+  "id": "d9c8ac5c1c9c3cb0280e344c2b90eb4036101a9b",
+  "source": "workday:sutterhealth",
+  "external_id": "R-148577",
+  "url": "https://sutterhealth.wd1.myworkdayjobs.com/en-US/SH/job/Sacramento/Inventory-Coordinator_R-148577",
+  "title": "Inventory Coordinator",
+  "company": "Sutter Health",
+  "location": "Sacramento",
+  "remote": null,
+  "salary_min": 58739,
+  "salary_max": 82243,
+  "posted_at": "2026-12-03T00:00:00.000Z",
+  "score": 0,
+  "verdict": {
+   "prefilter": "no title/domain keyword"
+  },
+  "first_seen_at": "2026-12-05T20:24:39.937Z"
  }
 }
