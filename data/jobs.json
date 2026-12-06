@@ -17452,5 +17452,59 @@
    "prefilter": "no title/domain keyword"
   },
   "first_seen_at": "2026-12-05T20:24:39.937Z"
+ },
+ "116cd7436a135065414f08aa75417263e985e919": {
+  "id": "116cd7436a135065414f08aa75417263e985e919",
+  "source": "adzuna",
+  "external_id": "5992343557",
+  "url": "https://www.adzuna.com/land/ad/5992343557?se=IECXPbPx8RGd66TepZIIPg&utm_medium=api&utm_source=53549fa7&v=A5C104B33E97D9E99464BD1AA692EEDAAB33D214",
+  "title": "Data Architect - Medicaid Enterprise Services",
+  "company": "Maximus",
+  "location": "Sacramento, Sacramento County",
+  "remote": null,
+  "salary_min": 120077,
+  "salary_max": 120077,
+  "posted_at": "2026-12-06T07:57:10.000Z",
+  "score": 0,
+  "verdict": {
+   "prefilter": "location \"Sacramento, Sacramento County\" not CA/remote"
+  },
+  "first_seen_at": "2026-12-06T20:26:26.202Z"
+ },
+ "03511e1780a0104faa58836bf45d2418db9fc875": {
+  "id": "03511e1780a0104faa58836bf45d2418db9fc875",
+  "source": "adzuna",
+  "external_id": "5992339490",
+  "url": "https://www.adzuna.com/land/ad/5992339490?se=clzYPbPx8RGd66TepZIIPg&utm_medium=api&utm_source=53549fa7&v=3482BC6A46BEB7C826E8B53EC2AD60A364928366",
+  "title": "Senior Manager - Cybersecurity Compliance",
+  "company": "CVS Health",
+  "location": "Sacramento, Sacramento County",
+  "remote": null,
+  "salary_min": 155021,
+  "salary_max": 155021,
+  "posted_at": "2026-12-06T07:52:44.000Z",
+  "score": 0,
+  "verdict": {
+   "prefilter": "no title/domain keyword"
+  },
+  "first_seen_at": "2026-12-06T20:26:26.202Z"
+ },
+ "4fd29d8d24ce0f38d2ab68beb876f4d2a2fe2645": {
+  "id": "4fd29d8d24ce0f38d2ab68beb876f4d2a2fe2645",
+  "source": "adzuna",
+  "external_id": "5992514822",
+  "url": "https://www.adzuna.com/land/ad/5992514822?se=lBUsQbPx8RGd66TepZIIPg&utm_medium=api&utm_source=53549fa7&v=3564C1A588841B8EF8ABF2E05E97E8FE81046381",
+  "title": "Talent Acquisition Professional",
+  "company": "eTeam Inc.",
+  "location": "Sacramento, Sacramento County",
+  "remote": null,
+  "salary_min": 46119,
+  "salary_max": 46119,
+  "posted_at": "2026-12-06T10:40:09.000Z",
+  "score": 0,
+  "verdict": {
+   "prefilter": "no title/domain keyword"
+  },
+  "first_seen_at": "2026-12-06T20:26:26.202Z"
  }
 }
