@@ -17506,5 +17506,41 @@
    "prefilter": "no title/domain keyword"
   },
   "first_seen_at": "2026-12-06T20:26:26.202Z"
+ },
+ "864a6ef8a2bd00dcd51c5a48831cf2c3fcf03878": {
+  "id": "864a6ef8a2bd00dcd51c5a48831cf2c3fcf03878",
+  "source": "adzuna",
+  "external_id": "5992800579",
+  "url": "https://www.adzuna.com/details/5992800579?utm_medium=api&utm_source=53549fa7",
+  "title": "Data Architect - Medicaid Enterprise Services",
+  "company": "Maximus",
+  "location": "Sacramento, Sacramento County",
+  "remote": null,
+  "salary_min": 160000,
+  "salary_max": 169000,
+  "posted_at": "2026-12-06T20:16:32.000Z",
+  "score": 0,
+  "verdict": {
+   "prefilter": "location \"Sacramento, Sacramento County\" not CA/remote"
+  },
+  "first_seen_at": "2026-12-07T07:59:43.064Z"
+ },
+ "2f5f54b579545172d99989b974909456d0fb6749": {
+  "id": "2f5f54b579545172d99989b974909456d0fb6749",
+  "source": "adzuna",
+  "external_id": "5992421670",
+  "url": "https://www.adzuna.com/details/5992421670?utm_medium=api&utm_source=53549fa7",
+  "title": "Associate, Healthcare & Analytics Strategy Consulting (MASC, Hybrid)",
+  "company": "IQVIA",
+  "location": "Boston Ravine, Nevada County",
+  "remote": null,
+  "salary_min": 65400,
+  "salary_max": 163600,
+  "posted_at": "2026-12-06T08:40:44.000Z",
+  "score": 0,
+  "verdict": {
+   "prefilter": "no title/domain keyword"
+  },
+  "first_seen_at": "2026-12-07T07:59:43.064Z"
  }
 }
