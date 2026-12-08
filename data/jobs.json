@@ -17560,5 +17560,113 @@
    "prefilter": "no title/domain keyword"
   },
   "first_seen_at": "2026-12-08T01:55:35.033Z"
+ },
+ "0f788d273ef1ffb4a7b92283228975ce7bf2e6bd": {
+  "id": "0f788d273ef1ffb4a7b92283228975ce7bf2e6bd",
+  "source": "adzuna",
+  "external_id": "5994710629",
+  "url": "https://www.adzuna.com/land/ad/5994710629?se=8MMK_zLz8RGQ_dNvClMZTQ&utm_medium=api&utm_source=53549fa7&v=FE3D787CECB0123700BE35F5D8E85749E1D8778D",
+  "title": "Care Consultant",
+  "company": "Snowline Hospice of El Dorado",
+  "location": "Rancho Cordova, Sacramento County",
+  "remote": null,
+  "salary_min": 65275,
+  "salary_max": 65275,
+  "posted_at": "2026-12-08T09:58:50.000Z",
+  "score": 0,
+  "verdict": {
+   "prefilter": "no title/domain keyword"
+  },
+  "first_seen_at": "2026-12-08T18:13:18.747Z"
+ },
+ "aca15030ac50a252f28c66ec744f2104fca7b568": {
+  "id": "aca15030ac50a252f28c66ec744f2104fca7b568",
+  "source": "adzuna",
+  "external_id": "5994678320",
+  "url": "https://www.adzuna.com/land/ad/5994678320?se=8MMK_zLz8RGQ_dNvClMZTQ&utm_medium=api&utm_source=53549fa7&v=70FBE4CB6F2BA76E5AB5755E466D0E6CBB1EECA4",
+  "title": "Hospice Care Consultant",
+  "company": "Snowline Hospice of El Dorado",
+  "location": "Rancho Cordova, Sacramento County",
+  "remote": null,
+  "salary_min": 90000,
+  "salary_max": 115000,
+  "posted_at": "2026-12-08T09:15:38.000Z",
+  "score": 0,
+  "verdict": {
+   "prefilter": "no title/domain keyword"
+  },
+  "first_seen_at": "2026-12-08T18:13:18.747Z"
+ },
+ "d0c146c661233888a9688f1d77e0cf84a465d56d": {
+  "id": "d0c146c661233888a9688f1d77e0cf84a465d56d",
+  "source": "adzuna",
+  "external_id": "5994553921",
+  "url": "https://www.adzuna.com/land/ad/5994553921?se=ip9s_zLz8RGG3spgb4kvXA&utm_medium=api&utm_source=53549fa7&v=2F5FA007B9CCE93150C0FEAC9008BC1B45C9A62C",
+  "title": "Healthcare Data Engineering, Management & Governance Consultant",
+  "company": "Accenture",
+  "location": "Sacramento, Sacramento County",
+  "remote": null,
+  "salary_min": 143868,
+  "salary_max": 143868,
+  "posted_at": "2026-12-08T07:54:40.000Z",
+  "score": 0,
+  "verdict": {
+   "prefilter": "no title/domain keyword"
+  },
+  "first_seen_at": "2026-12-08T18:13:18.747Z"
+ },
+ "b975f631f5f89e57f1cc4753db2be4915e65f1eb": {
+  "id": "b975f631f5f89e57f1cc4753db2be4915e65f1eb",
+  "source": "adzuna",
+  "external_id": "5994553841",
+  "url": "https://www.adzuna.com/land/ad/5994553841?se=ip9s_zLz8RGG3spgb4kvXA&utm_medium=api&utm_source=53549fa7&v=47CD105BB468765C6F0F60AF3894F585C2BC3147",
+  "title": "Health Data Architect and Data Engineering Lead",
+  "company": "Accenture",
+  "location": "Sacramento, Sacramento County",
+  "remote": null,
+  "salary_min": 234087,
+  "salary_max": 234087,
+  "posted_at": "2026-12-08T07:54:39.000Z",
+  "score": 0,
+  "verdict": {
+   "prefilter": "no title/domain keyword"
+  },
+  "first_seen_at": "2026-12-08T18:13:18.747Z"
+ },
+ "0ff6dd85e244481b9f4a1c1815b05e2f6ed8bade": {
+  "id": "0ff6dd85e244481b9f4a1c1815b05e2f6ed8bade",
+  "source": "adzuna",
+  "external_id": "5994553761",
+  "url": "https://www.adzuna.com/land/ad/5994553761?se=ip9s_zLz8RGG3spgb4kvXA&utm_medium=api&utm_source=53549fa7&v=E9FA37240115BEB26EFF0134C4ED7A68E0136CAE",
+  "title": "Healthcare AI & Data Enterprise Architect Director",
+  "company": "Accenture",
+  "location": "Sacramento, Sacramento County",
+  "remote": null,
+  "salary_min": 310190,
+  "salary_max": 310190,
+  "posted_at": "2026-12-08T07:54:39.000Z",
+  "score": 0,
+  "verdict": {
+   "prefilter": "location \"Sacramento, Sacramento County\" not CA/remote"
+  },
+  "first_seen_at": "2026-12-08T18:13:18.747Z"
+ },
+ "dd50b13f4769dd25882b548ffb5d05dfc0f347c4": {
+  "id": "dd50b13f4769dd25882b548ffb5d05dfc0f347c4",
+  "source": "adzuna",
+  "external_id": "5994553816",
+  "url": "https://www.adzuna.com/land/ad/5994553816?se=vOHe_zLz8RG9NuSgiGCuNg&utm_medium=api&utm_source=53549fa7&v=A24CAD7B7DF4FDCD2049F311149F82A9615C94EA",
+  "title": "Health Industry - Clinical Management Associate Director",
+  "company": "Accenture",
+  "location": "Sacramento, Sacramento County",
+  "remote": null,
+  "salary_min": 249437,
+  "salary_max": 249437,
+  "posted_at": "2026-12-08T07:54:39.000Z",
+  "score": 0,
+  "verdict": {
+   "prefilter": "no title/domain keyword"
+  },
+  "first_seen_at": "2026-12-08T18:13:18.747Z"
  }
 }
