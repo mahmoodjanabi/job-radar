@@ -17542,5 +17542,23 @@
    "prefilter": "no title/domain keyword"
   },
   "first_seen_at": "2026-12-07T07:59:43.064Z"
+ },
+ "236e4526d679190785c4c75352e4c2f3db3672d2": {
+  "id": "236e4526d679190785c4c75352e4c2f3db3672d2",
+  "source": "adzuna",
+  "external_id": "5993850304",
+  "url": "https://www.adzuna.com/details/5993850304?utm_medium=api&utm_source=53549fa7",
+  "title": "Care Consultant",
+  "company": "Snowline Health",
+  "location": "Rancho Cordova, Sacramento County",
+  "remote": null,
+  "salary_min": 90000,
+  "salary_max": 115000,
+  "posted_at": "2026-12-07T19:44:34.000Z",
+  "score": 0,
+  "verdict": {
+   "prefilter": "no title/domain keyword"
+  },
+  "first_seen_at": "2026-12-08T01:55:35.033Z"
  }
 }
