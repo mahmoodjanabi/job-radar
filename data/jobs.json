@@ -17668,5 +17668,41 @@
    "prefilter": "no title/domain keyword"
   },
   "first_seen_at": "2026-12-08T18:13:18.747Z"
+ },
+ "5f636ff618dcb7a1f325adaacee01ac7d8b15698": {
+  "id": "5f636ff618dcb7a1f325adaacee01ac7d8b15698",
+  "source": "adzuna",
+  "external_id": "5995788094",
+  "url": "https://www.adzuna.com/details/5995788094?utm_medium=api&utm_source=53549fa7",
+  "title": "Licensed Mental Health Therapist for Outpatient Services",
+  "company": "Life Care Health Clinic",
+  "location": "Elk Grove, Sacramento County",
+  "remote": null,
+  "salary_min": 115000,
+  "salary_max": 130000,
+  "posted_at": "2026-12-09T04:48:50.000Z",
+  "score": 0,
+  "verdict": {
+   "prefilter": "no title/domain keyword"
+  },
+  "first_seen_at": "2026-12-09T20:47:08.746Z"
+ },
+ "a2bd1440bdaecf7b1c5accf4697ba9696c3204fc": {
+  "id": "a2bd1440bdaecf7b1c5accf4697ba9696c3204fc",
+  "source": "adzuna",
+  "external_id": "5996063061",
+  "url": "https://www.adzuna.com/details/5996063061?utm_medium=api&utm_source=53549fa7",
+  "title": "Commercial HVAC Project Manager",
+  "company": "Gpac",
+  "location": "Sacramento, Sacramento County",
+  "remote": null,
+  "salary_min": 75000,
+  "salary_max": 120000,
+  "posted_at": "2026-12-09T08:27:41.000Z",
+  "score": 0,
+  "verdict": {
+   "prefilter": "location \"Sacramento, Sacramento County\" not CA/remote"
+  },
+  "first_seen_at": "2026-12-09T20:47:08.746Z"
  }
 }
