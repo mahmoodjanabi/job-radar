@@ -17704,5 +17704,77 @@
    "prefilter": "location \"Sacramento, Sacramento County\" not CA/remote"
   },
   "first_seen_at": "2026-12-09T20:47:08.746Z"
+ },
+ "75565b39b9cbb956ba5d1ea3a4c20e60f8ebcbe6": {
+  "id": "75565b39b9cbb956ba5d1ea3a4c20e60f8ebcbe6",
+  "source": "adzuna",
+  "external_id": "5997102204",
+  "url": "https://www.adzuna.com/land/ad/5997102204?se=7u2-NqX08RGDGKToz_A86Q&utm_medium=api&utm_source=53549fa7&v=AC699F056D18C2774E57999BF5D7EADCB904A964",
+  "title": "Utilization Management Nurse 3",
+  "company": "TALENT Software Services",
+  "location": "Mather, Sacramento County",
+  "remote": null,
+  "salary_min": 93600,
+  "salary_max": 104000,
+  "posted_at": "2026-12-10T01:50:02.000Z",
+  "score": 0,
+  "verdict": {
+   "prefilter": "no title/domain keyword"
+  },
+  "first_seen_at": "2026-12-10T14:23:28.377Z"
+ },
+ "e4752f00dae03487e91ad57e7acb7a66c749bc99": {
+  "id": "e4752f00dae03487e91ad57e7acb7a66c749bc99",
+  "source": "adzuna",
+  "external_id": "5996824908",
+  "url": "https://www.adzuna.com/land/ad/5996824908?se=trh3NqX08RG6z4IKI7bUrA&utm_medium=api&utm_source=53549fa7&v=95FE3EB7245A02B00A4B2B391E7A5D598E1C7DAD",
+  "title": "Nurse Director - Maternal Child Health",
+  "company": "Fox Point Recruitment LLC",
+  "location": "Sacramento, Sacramento County",
+  "remote": null,
+  "salary_min": 170483,
+  "salary_max": 170483,
+  "posted_at": "2026-12-09T22:48:04.000Z",
+  "score": 0,
+  "verdict": {
+   "prefilter": "no title/domain keyword"
+  },
+  "first_seen_at": "2026-12-10T14:23:28.377Z"
+ },
+ "9e24057c236240e0d11e54a0e0a28105de7c1c52": {
+  "id": "9e24057c236240e0d11e54a0e0a28105de7c1c52",
+  "source": "adzuna",
+  "external_id": "5997912384",
+  "url": "https://www.adzuna.com/details/5997912384?utm_medium=api&utm_source=53549fa7",
+  "title": "Commercial HVAC Project Manager",
+  "company": "Gpac",
+  "location": "Sacramento, Sacramento County",
+  "remote": null,
+  "salary_min": 75000,
+  "salary_max": 120000,
+  "posted_at": "2026-12-10T08:27:21.000Z",
+  "score": 0,
+  "verdict": {
+   "prefilter": "location \"Sacramento, Sacramento County\" not CA/remote"
+  },
+  "first_seen_at": "2026-12-10T14:23:28.377Z"
+ },
+ "515d5ef991f8adf9062e0785a919dcfe71569708": {
+  "id": "515d5ef991f8adf9062e0785a919dcfe71569708",
+  "source": "workday:sutterhealth",
+  "external_id": "R-149171",
+  "url": "https://sutterhealth.wd1.myworkdayjobs.com/en-US/SH/job/Roseville/Medical-Assistant-II--Dermatology-and-MOHS_R-149171",
+  "title": "Medical Assistant II, Dermatology and MOHS",
+  "company": "Sutter Health",
+  "location": "Roseville",
+  "remote": null,
+  "salary_min": 60902,
+  "salary_max": 85259,
+  "posted_at": "2026-12-09T00:00:00.000Z",
+  "score": 0,
+  "verdict": {
+   "prefilter": "no title/domain keyword"
+  },
+  "first_seen_at": "2026-12-10T14:23:28.377Z"
  }
 }
