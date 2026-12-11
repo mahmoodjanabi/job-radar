@@ -17776,5 +17776,23 @@
    "prefilter": "no title/domain keyword"
   },
   "first_seen_at": "2026-12-10T14:23:28.377Z"
+ },
+ "d41a6c68fdedb6f3204848af7f09f653f071dbb9": {
+  "id": "d41a6c68fdedb6f3204848af7f09f653f071dbb9",
+  "source": "adzuna",
+  "external_id": "5998763465",
+  "url": "https://www.adzuna.com/land/ad/5998763465?se=CsuCzEL18RG-J7Typu4gbw&utm_medium=api&utm_source=53549fa7&v=E9ACEAC789AB80C216E880A5EC06EBDC708A2869",
+  "title": "Utilization Management Nurse 3",
+  "company": "TALENT Software Services",
+  "location": "Mather, Sacramento County",
+  "remote": null,
+  "salary_min": 93600,
+  "salary_max": 104000,
+  "posted_at": "2026-12-10T19:52:33.000Z",
+  "score": 0,
+  "verdict": {
+   "prefilter": "no title/domain keyword"
+  },
+  "first_seen_at": "2026-12-11T09:11:17.936Z"
  }
 }
