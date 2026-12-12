@@ -17794,5 +17794,797 @@
    "prefilter": "no title/domain keyword"
   },
   "first_seen_at": "2026-12-11T09:11:17.936Z"
+ },
+ "c7df3102e7b0aee2bf37372180d3805e7405c523": {
+  "id": "c7df3102e7b0aee2bf37372180d3805e7405c523",
+  "source": "adzuna",
+  "external_id": "5994992441",
+  "url": "https://www.adzuna.com/land/ad/5994992441?se=NoVarO_18RGtX7yeciEipw&utm_medium=api&utm_source=53549fa7&v=7858138CC0CD3C9A4E3184A1C47177BAADA2DD5B",
+  "title": "Care Consultant",
+  "company": "Snowline Hospice of El Dorado",
+  "location": "Rancho Cordova, Sacramento County",
+  "remote": null,
+  "salary_min": 64848,
+  "salary_max": 64848,
+  "posted_at": "2026-12-08T15:56:53.000Z",
+  "score": 0,
+  "verdict": {
+   "prefilter": "no title/domain keyword"
+  },
+  "first_seen_at": "2026-12-12T05:48:59.156Z"
+ },
+ "9b422de6bf45a1f385964aa17e6e01caa8988f05": {
+  "id": "9b422de6bf45a1f385964aa17e6e01caa8988f05",
+  "source": "adzuna",
+  "external_id": "5999688624",
+  "url": "https://www.adzuna.com/land/ad/5999688624?se=os6prO_18RGSCe0hnxOY1A&utm_medium=api&utm_source=53549fa7&v=A57272222EACAA63DD3A69081266FAD321F7E3FF",
+  "title": "Director of Applied Science- Clinical Digital Assistant",
+  "company": "Oracle",
+  "location": "Sacramento, Sacramento County",
+  "remote": null,
+  "salary_min": 171245,
+  "salary_max": 171245,
+  "posted_at": "2026-12-11T08:00:29.000Z",
+  "score": 0,
+  "verdict": {
+   "prefilter": "no title/domain keyword"
+  },
+  "first_seen_at": "2026-12-12T05:48:59.156Z"
+ },
+ "ebbf460af28c1f54061de4c815fd41831af3c2f4": {
+  "id": "ebbf460af28c1f54061de4c815fd41831af3c2f4",
+  "source": "adzuna",
+  "external_id": "6000570828",
+  "url": "https://www.adzuna.com/details/6000570828?utm_medium=api&utm_source=53549fa7",
+  "title": "Utilization Management Nurse 3",
+  "company": "TALENT Software Services",
+  "location": "Mather, Sacramento County",
+  "remote": null,
+  "salary_min": 93600,
+  "salary_max": 104000,
+  "posted_at": "2026-12-11T23:02:16.000Z",
+  "score": 0,
+  "verdict": {
+   "prefilter": "no title/domain keyword"
+  },
+  "first_seen_at": "2026-12-12T05:48:59.156Z"
+ },
+ "042ae84bcbd14eea07cffcf0a506d5987b70c630": {
+  "id": "042ae84bcbd14eea07cffcf0a506d5987b70c630",
+  "source": "adzuna",
+  "external_id": "6000186008",
+  "url": "https://www.adzuna.com/details/6000186008?utm_medium=api&utm_source=53549fa7",
+  "title": "Travel Nurse RN - Hospice - $3,328 per week in Sacramento, CA",
+  "company": "TravelNurseSource",
+  "location": "Sacramento, Sacramento County",
+  "remote": null,
+  "salary_min": 13312,
+  "salary_max": 13312,
+  "posted_at": "2026-12-11T15:25:18.000Z",
+  "score": 0,
+  "verdict": {
+   "prefilter": "no title/domain keyword"
+  },
+  "first_seen_at": "2026-12-12T05:48:59.156Z"
+ },
+ "5d4f3ec4990515e3d7c5842ca149e59894539798": {
+  "id": "5d4f3ec4990515e3d7c5842ca149e59894539798",
+  "source": "adzuna",
+  "external_id": "6000185983",
+  "url": "https://www.adzuna.com/details/6000185983?utm_medium=api&utm_source=53549fa7",
+  "title": "Travel Nurse RN - Hospice - $3,328 per week in Sacramento, CA",
+  "company": "Medical Solutions",
+  "location": "Sacramento, Sacramento County",
+  "remote": null,
+  "salary_min": 13312,
+  "salary_max": 13312,
+  "posted_at": "2026-12-11T15:25:18.000Z",
+  "score": 0,
+  "verdict": {
+   "prefilter": "no title/domain keyword"
+  },
+  "first_seen_at": "2026-12-12T05:48:59.156Z"
+ },
+ "c3d8ae0fa7de09db640282fd4a5f0a3b7455b030": {
+  "id": "c3d8ae0fa7de09db640282fd4a5f0a3b7455b030",
+  "source": "adzuna",
+  "external_id": "6000185863",
+  "url": "https://www.adzuna.com/details/6000185863?utm_medium=api&utm_source=53549fa7",
+  "title": "Travel Nurse RN - Telemetry - $2,231 per week in Auburn, CA",
+  "company": "TravelNurseSource",
+  "location": "Auburn, Placer County",
+  "remote": null,
+  "salary_min": 8924,
+  "salary_max": 8924,
+  "posted_at": "2026-12-11T15:25:17.000Z",
+  "score": 0,
+  "verdict": {
+   "prefilter": "no title/domain keyword"
+  },
+  "first_seen_at": "2026-12-12T05:48:59.156Z"
+ },
+ "e2d2b68a4cbf625553dd972a3c421624396b8a1f": {
+  "id": "e2d2b68a4cbf625553dd972a3c421624396b8a1f",
+  "source": "adzuna",
+  "external_id": "6000185768",
+  "url": "https://www.adzuna.com/details/6000185768?utm_medium=api&utm_source=53549fa7",
+  "title": "Travel Nurse RN - Telemetry - $2,231 per week in Auburn, CA",
+  "company": "Medical Solutions",
+  "location": "Auburn, Placer County",
+  "remote": null,
+  "salary_min": 8924,
+  "salary_max": 8924,
+  "posted_at": "2026-12-11T15:25:16.000Z",
+  "score": 0,
+  "verdict": {
+   "prefilter": "no title/domain keyword"
+  },
+  "first_seen_at": "2026-12-12T05:48:59.156Z"
+ },
+ "02c6e6e469dd2056984e27ac0c5e5f60ee582d7d": {
+  "id": "02c6e6e469dd2056984e27ac0c5e5f60ee582d7d",
+  "source": "adzuna",
+  "external_id": "6000184217",
+  "url": "https://www.adzuna.com/details/6000184217?utm_medium=api&utm_source=53549fa7",
+  "title": "Travel Nurse RN - Infusion - $2,282 per week in Roseville, CA",
+  "company": "Medical Solutions",
+  "location": "Roseville, Placer County",
+  "remote": null,
+  "salary_min": 9128,
+  "salary_max": 9128,
+  "posted_at": "2026-12-11T15:25:05.000Z",
+  "score": 0,
+  "verdict": {
+   "prefilter": "no title/domain keyword"
+  },
+  "first_seen_at": "2026-12-12T05:48:59.156Z"
+ },
+ "718974bd00aaef13c8d0b4a55c60b6bbbf977c3c": {
+  "id": "718974bd00aaef13c8d0b4a55c60b6bbbf977c3c",
+  "source": "adzuna",
+  "external_id": "6000184214",
+  "url": "https://www.adzuna.com/details/6000184214?utm_medium=api&utm_source=53549fa7",
+  "title": "Travel Nurse RN - Infusion - $2,282 per week in Roseville, CA",
+  "company": "TravelNurseSource",
+  "location": "Roseville, Placer County",
+  "remote": null,
+  "salary_min": 9128,
+  "salary_max": 9128,
+  "posted_at": "2026-12-11T15:25:05.000Z",
+  "score": 0,
+  "verdict": {
+   "prefilter": "no title/domain keyword"
+  },
+  "first_seen_at": "2026-12-12T05:48:59.156Z"
+ },
+ "34ea10b436aa8afb9e97a28bfb2ece946b24ffff": {
+  "id": "34ea10b436aa8afb9e97a28bfb2ece946b24ffff",
+  "source": "adzuna",
+  "external_id": "6000184059",
+  "url": "https://www.adzuna.com/details/6000184059?utm_medium=api&utm_source=53549fa7",
+  "title": "Travel Nurse RN - Pediatrics - $2,356 per week in Sacramento, CA",
+  "company": "TravelNurseSource",
+  "location": "Sacramento, Sacramento County",
+  "remote": null,
+  "salary_min": 9424,
+  "salary_max": 9424,
+  "posted_at": "2026-12-11T15:25:02.000Z",
+  "score": 0,
+  "verdict": {
+   "prefilter": "no title/domain keyword"
+  },
+  "first_seen_at": "2026-12-12T05:48:59.156Z"
+ },
+ "7ab08717aea72b81dd9e35f8f4dbeef15df54633": {
+  "id": "7ab08717aea72b81dd9e35f8f4dbeef15df54633",
+  "source": "adzuna",
+  "external_id": "6000184057",
+  "url": "https://www.adzuna.com/details/6000184057?utm_medium=api&utm_source=53549fa7",
+  "title": "Travel Nurse RN - Pediatrics - $2,356 per week in Sacramento, CA",
+  "company": "Medical Solutions",
+  "location": "Sacramento, Sacramento County",
+  "remote": null,
+  "salary_min": 9424,
+  "salary_max": 9424,
+  "posted_at": "2026-12-11T15:25:02.000Z",
+  "score": 0,
+  "verdict": {
+   "prefilter": "no title/domain keyword"
+  },
+  "first_seen_at": "2026-12-12T05:48:59.156Z"
+ },
+ "45c026053cfa8ef7fc3b5b0cb1c3611818312fba": {
+  "id": "45c026053cfa8ef7fc3b5b0cb1c3611818312fba",
+  "source": "adzuna",
+  "external_id": "6000183358",
+  "url": "https://www.adzuna.com/details/6000183358?utm_medium=api&utm_source=53549fa7",
+  "title": "Travel Nurse RN - Operating Room - $3,091 per week in Marysville, CA",
+  "company": "TravelNurseSource",
+  "location": "Marysville, Yuba County",
+  "remote": null,
+  "salary_min": 12364,
+  "salary_max": 12364,
+  "posted_at": "2026-12-11T15:24:57.000Z",
+  "score": 0,
+  "verdict": {
+   "prefilter": "no title/domain keyword"
+  },
+  "first_seen_at": "2026-12-12T05:48:59.156Z"
+ },
+ "5c49a141f2704d8075496171669f0da27b088068": {
+  "id": "5c49a141f2704d8075496171669f0da27b088068",
+  "source": "adzuna",
+  "external_id": "6000183371",
+  "url": "https://www.adzuna.com/details/6000183371?utm_medium=api&utm_source=53549fa7",
+  "title": "Travel Nurse RN - Operating Room - $3,091 per week in Marysville, CA",
+  "company": "Medical Solutions",
+  "location": "Marysville, Yuba County",
+  "remote": null,
+  "salary_min": 12364,
+  "salary_max": 12364,
+  "posted_at": "2026-12-11T15:24:57.000Z",
+  "score": 0,
+  "verdict": {
+   "prefilter": "no title/domain keyword"
+  },
+  "first_seen_at": "2026-12-12T05:48:59.156Z"
+ },
+ "f9d528ff359dc698c8c7bd5a8f4b09b320283272": {
+  "id": "f9d528ff359dc698c8c7bd5a8f4b09b320283272",
+  "source": "adzuna",
+  "external_id": "6000182658",
+  "url": "https://www.adzuna.com/details/6000182658?utm_medium=api&utm_source=53549fa7",
+  "title": "Travel Nurse RN - Emergency Room (ER) / Trauma - $2,331 per week in Roseville, CA",
+  "company": "TravelNurseSource",
+  "location": "Roseville, Placer County",
+  "remote": null,
+  "salary_min": 9324,
+  "salary_max": 9324,
+  "posted_at": "2026-12-11T15:24:51.000Z",
+  "score": 0,
+  "verdict": {
+   "prefilter": "no title/domain keyword"
+  },
+  "first_seen_at": "2026-12-12T05:48:59.156Z"
+ },
+ "957b4a55470fea9f67e427e230dd3a8d37f6bafa": {
+  "id": "957b4a55470fea9f67e427e230dd3a8d37f6bafa",
+  "source": "adzuna",
+  "external_id": "6000182603",
+  "url": "https://www.adzuna.com/details/6000182603?utm_medium=api&utm_source=53549fa7",
+  "title": "Travel Nurse RN - Emergency Room (ER) / Trauma - $2,331 per week in Roseville, CA",
+  "company": "Medical Solutions",
+  "location": "Roseville, Placer County",
+  "remote": null,
+  "salary_min": 9324,
+  "salary_max": 9324,
+  "posted_at": "2026-12-11T15:24:50.000Z",
+  "score": 0,
+  "verdict": {
+   "prefilter": "no title/domain keyword"
+  },
+  "first_seen_at": "2026-12-12T05:48:59.156Z"
+ },
+ "a8288ec4061cb2e57ec54d1018453f01af0a1ecd": {
+  "id": "a8288ec4061cb2e57ec54d1018453f01af0a1ecd",
+  "source": "adzuna",
+  "external_id": "6000182458",
+  "url": "https://www.adzuna.com/details/6000182458?utm_medium=api&utm_source=53549fa7",
+  "title": "Travel Nurse RN - Infusion - $2,282 per week in Sacramento, CA",
+  "company": "TravelNurseSource",
+  "location": "Sacramento, Sacramento County",
+  "remote": null,
+  "salary_min": 9128,
+  "salary_max": 9128,
+  "posted_at": "2026-12-11T15:24:49.000Z",
+  "score": 0,
+  "verdict": {
+   "prefilter": "no title/domain keyword"
+  },
+  "first_seen_at": "2026-12-12T05:48:59.156Z"
+ },
+ "5362c952f18214f742c638a235dd6279e53ee563": {
+  "id": "5362c952f18214f742c638a235dd6279e53ee563",
+  "source": "adzuna",
+  "external_id": "6000182470",
+  "url": "https://www.adzuna.com/details/6000182470?utm_medium=api&utm_source=53549fa7",
+  "title": "Travel Nurse RN - Infusion - $2,282 per week in Sacramento, CA",
+  "company": "Medical Solutions",
+  "location": "Sacramento, Sacramento County",
+  "remote": null,
+  "salary_min": 9128,
+  "salary_max": 9128,
+  "posted_at": "2026-12-11T15:24:49.000Z",
+  "score": 0,
+  "verdict": {
+   "prefilter": "no title/domain keyword"
+  },
+  "first_seen_at": "2026-12-12T05:48:59.156Z"
+ },
+ "d7aba7385cb67c61dbec708dba1f5a07d263d0ba": {
+  "id": "d7aba7385cb67c61dbec708dba1f5a07d263d0ba",
+  "source": "adzuna",
+  "external_id": "6000181993",
+  "url": "https://www.adzuna.com/details/6000181993?utm_medium=api&utm_source=53549fa7",
+  "title": "Travel Nurse RN - Endoscopy - $2,304 per week in Marysville, CA",
+  "company": "Medical Solutions",
+  "location": "Marysville, Yuba County",
+  "remote": null,
+  "salary_min": 9216,
+  "salary_max": 9216,
+  "posted_at": "2026-12-11T15:24:45.000Z",
+  "score": 0,
+  "verdict": {
+   "prefilter": "no title/domain keyword"
+  },
+  "first_seen_at": "2026-12-12T05:48:59.156Z"
+ },
+ "9efc667d39c54dcd03a6f1b046b4031f1567991b": {
+  "id": "9efc667d39c54dcd03a6f1b046b4031f1567991b",
+  "source": "adzuna",
+  "external_id": "6000181912",
+  "url": "https://www.adzuna.com/details/6000181912?utm_medium=api&utm_source=53549fa7",
+  "title": "Travel Nurse RN - Endoscopy - $2,304 per week in Marysville, CA",
+  "company": "TravelNurseSource",
+  "location": "Marysville, Yuba County",
+  "remote": null,
+  "salary_min": 9216,
+  "salary_max": 9216,
+  "posted_at": "2026-12-11T15:24:44.000Z",
+  "score": 0,
+  "verdict": {
+   "prefilter": "no title/domain keyword"
+  },
+  "first_seen_at": "2026-12-12T05:48:59.156Z"
+ },
+ "c5600e9004caa446620c82d38936562cb316525d": {
+  "id": "c5600e9004caa446620c82d38936562cb316525d",
+  "source": "adzuna",
+  "external_id": "6000181198",
+  "url": "https://www.adzuna.com/details/6000181198?utm_medium=api&utm_source=53549fa7",
+  "title": "Travel Nurse RN - Infusion - $2,310 per week in Davis, CA",
+  "company": "Medical Solutions",
+  "location": "Davis, Yolo County",
+  "remote": null,
+  "salary_min": 9240,
+  "salary_max": 9240,
+  "posted_at": "2026-12-11T15:24:38.000Z",
+  "score": 0,
+  "verdict": {
+   "prefilter": "no title/domain keyword"
+  },
+  "first_seen_at": "2026-12-12T05:48:59.156Z"
+ },
+ "d52699b7c55bdbdc72bced382d259030e4cdb342": {
+  "id": "d52699b7c55bdbdc72bced382d259030e4cdb342",
+  "source": "adzuna",
+  "external_id": "6000181193",
+  "url": "https://www.adzuna.com/details/6000181193?utm_medium=api&utm_source=53549fa7",
+  "title": "Travel Nurse RN - Infusion - $2,310 per week in Davis, CA",
+  "company": "TravelNurseSource",
+  "location": "Davis, Yolo County",
+  "remote": null,
+  "salary_min": 9240,
+  "salary_max": 9240,
+  "posted_at": "2026-12-11T15:24:38.000Z",
+  "score": 0,
+  "verdict": {
+   "prefilter": "no title/domain keyword"
+  },
+  "first_seen_at": "2026-12-12T05:48:59.156Z"
+ },
+ "65afec80baf44fcc121f8b482e6ec34c4e3842f1": {
+  "id": "65afec80baf44fcc121f8b482e6ec34c4e3842f1",
+  "source": "adzuna",
+  "external_id": "6000180902",
+  "url": "https://www.adzuna.com/details/6000180902?utm_medium=api&utm_source=53549fa7",
+  "title": "Travel Nurse RN - Cardiovascular Operating Room - $2,304 per week in Sacramento, CA",
+  "company": "Medical Solutions",
+  "location": "Sacramento, Sacramento County",
+  "remote": null,
+  "salary_min": 9216,
+  "salary_max": 9216,
+  "posted_at": "2026-12-11T15:24:34.000Z",
+  "score": 0,
+  "verdict": {
+   "prefilter": "no title/domain keyword"
+  },
+  "first_seen_at": "2026-12-12T05:48:59.156Z"
+ },
+ "10a45b9d3b99b7e6fc1b381533836b80b38010a8": {
+  "id": "10a45b9d3b99b7e6fc1b381533836b80b38010a8",
+  "source": "adzuna",
+  "external_id": "6000180913",
+  "url": "https://www.adzuna.com/details/6000180913?utm_medium=api&utm_source=53549fa7",
+  "title": "Travel Nurse RN - Cardiovascular Operating Room - $2,304 per week in Sacramento, CA",
+  "company": "TravelNurseSource",
+  "location": "Sacramento, Sacramento County",
+  "remote": null,
+  "salary_min": 9216,
+  "salary_max": 9216,
+  "posted_at": "2026-12-11T15:24:34.000Z",
+  "score": 0,
+  "verdict": {
+   "prefilter": "no title/domain keyword"
+  },
+  "first_seen_at": "2026-12-12T05:48:59.156Z"
+ },
+ "93f3e3903a4cef25ba3e141de0a4d19a66f84db1": {
+  "id": "93f3e3903a4cef25ba3e141de0a4d19a66f84db1",
+  "source": "adzuna",
+  "external_id": "6000110823",
+  "url": "https://www.adzuna.com/details/6000110823?utm_medium=api&utm_source=53549fa7",
+  "title": "Travel Nurse RN - Pediatric Intensive Care Unit - $3,763 per week in Roseville, CA",
+  "company": "TravelNurseSource",
+  "location": "Roseville, Placer County",
+  "remote": null,
+  "salary_min": 15052,
+  "salary_max": 15052,
+  "posted_at": "2026-12-11T15:13:58.000Z",
+  "score": 0,
+  "verdict": {
+   "prefilter": "no title/domain keyword"
+  },
+  "first_seen_at": "2026-12-12T05:48:59.156Z"
+ },
+ "50185c8b73e984acaa1f8c832676603d4cc11d3f": {
+  "id": "50185c8b73e984acaa1f8c832676603d4cc11d3f",
+  "source": "adzuna",
+  "external_id": "6000110781",
+  "url": "https://www.adzuna.com/details/6000110781?utm_medium=api&utm_source=53549fa7",
+  "title": "Travel Nurse RN - Pediatric Intensive Care Unit - $3,763 per week in Roseville, CA",
+  "company": "Medical Solutions",
+  "location": "Roseville, Placer County",
+  "remote": null,
+  "salary_min": 15052,
+  "salary_max": 15052,
+  "posted_at": "2026-12-11T15:13:58.000Z",
+  "score": 0,
+  "verdict": {
+   "prefilter": "no title/domain keyword"
+  },
+  "first_seen_at": "2026-12-12T05:48:59.156Z"
+ },
+ "894dd29e37416ec65ffb2b3f4e8538fbdc036e12": {
+  "id": "894dd29e37416ec65ffb2b3f4e8538fbdc036e12",
+  "source": "adzuna",
+  "external_id": "6000184131",
+  "url": "https://www.adzuna.com/details/6000184131?utm_medium=api&utm_source=53549fa7",
+  "title": "Travel Nurse RN - Operating Room - $2,662 per week in Lodi, CA",
+  "company": "Medical Solutions",
+  "location": "Lodi, San Joaquin County",
+  "remote": null,
+  "salary_min": 10648,
+  "salary_max": 10648,
+  "posted_at": "2026-12-11T15:25:03.000Z",
+  "score": 0,
+  "verdict": {
+   "prefilter": "no title/domain keyword"
+  },
+  "first_seen_at": "2026-12-12T05:48:59.156Z"
+ },
+ "335c96d6e9fa930e67050126de0522da87cc1299": {
+  "id": "335c96d6e9fa930e67050126de0522da87cc1299",
+  "source": "adzuna",
+  "external_id": "6000184133",
+  "url": "https://www.adzuna.com/details/6000184133?utm_medium=api&utm_source=53549fa7",
+  "title": "Travel Nurse RN - Operating Room - $2,662 per week in Lodi, CA",
+  "company": "TravelNurseSource",
+  "location": "Lodi, San Joaquin County",
+  "remote": null,
+  "salary_min": 10648,
+  "salary_max": 10648,
+  "posted_at": "2026-12-11T15:25:03.000Z",
+  "score": 0,
+  "verdict": {
+   "prefilter": "no title/domain keyword"
+  },
+  "first_seen_at": "2026-12-12T05:48:59.156Z"
+ },
+ "8a0b51a326dee1dc39fe0c1e87dc1ccd0e40164b": {
+  "id": "8a0b51a326dee1dc39fe0c1e87dc1ccd0e40164b",
+  "source": "adzuna",
+  "external_id": "6000184139",
+  "url": "https://www.adzuna.com/details/6000184139?utm_medium=api&utm_source=53549fa7",
+  "title": "Travel Nurse RN - Medical-Surgical - $2,661 per week in Lodi, CA",
+  "company": "TravelNurseSource",
+  "location": "Lodi, San Joaquin County",
+  "remote": null,
+  "salary_min": 10644,
+  "salary_max": 10644,
+  "posted_at": "2026-12-11T15:25:03.000Z",
+  "score": 0,
+  "verdict": {
+   "prefilter": "no title/domain keyword"
+  },
+  "first_seen_at": "2026-12-12T05:48:59.156Z"
+ },
+ "204388dd41d0824b36e7fbfd1e4938c4624b866a": {
+  "id": "204388dd41d0824b36e7fbfd1e4938c4624b866a",
+  "source": "adzuna",
+  "external_id": "6000184145",
+  "url": "https://www.adzuna.com/details/6000184145?utm_medium=api&utm_source=53549fa7",
+  "title": "Travel Nurse RN - Medical-Surgical - $2,661 per week in Lodi, CA",
+  "company": "Medical Solutions",
+  "location": "Lodi, San Joaquin County",
+  "remote": null,
+  "salary_min": 10644,
+  "salary_max": 10644,
+  "posted_at": "2026-12-11T15:25:03.000Z",
+  "score": 0,
+  "verdict": {
+   "prefilter": "no title/domain keyword"
+  },
+  "first_seen_at": "2026-12-12T05:48:59.156Z"
+ },
+ "b00bc9bd89ec76802ed9ca3c32c2490d4d35dd6f": {
+  "id": "b00bc9bd89ec76802ed9ca3c32c2490d4d35dd6f",
+  "source": "adzuna",
+  "external_id": "6000182116",
+  "url": "https://www.adzuna.com/details/6000182116?utm_medium=api&utm_source=53549fa7",
+  "title": "Travel Nurse RN - Cardiovascular Intensive Care Unit - $3,091 per week in Lodi, CA",
+  "company": "TravelNurseSource",
+  "location": "Lodi, San Joaquin County",
+  "remote": null,
+  "salary_min": 12364,
+  "salary_max": 12364,
+  "posted_at": "2026-12-11T15:24:47.000Z",
+  "score": 0,
+  "verdict": {
+   "prefilter": "no title/domain keyword"
+  },
+  "first_seen_at": "2026-12-12T05:48:59.156Z"
+ },
+ "d45cd82cf4cc465389ff1e460950f5afc868306e": {
+  "id": "d45cd82cf4cc465389ff1e460950f5afc868306e",
+  "source": "adzuna",
+  "external_id": "6000182137",
+  "url": "https://www.adzuna.com/details/6000182137?utm_medium=api&utm_source=53549fa7",
+  "title": "Travel Nurse RN - Cardiovascular Intensive Care Unit - $3,091 per week in Lodi, CA",
+  "company": "Medical Solutions",
+  "location": "Lodi, San Joaquin County",
+  "remote": null,
+  "salary_min": 12364,
+  "salary_max": 12364,
+  "posted_at": "2026-12-11T15:24:47.000Z",
+  "score": 0,
+  "verdict": {
+   "prefilter": "no title/domain keyword"
+  },
+  "first_seen_at": "2026-12-12T05:48:59.156Z"
+ },
+ "e48afed30d66450e82a06fa045c1209699ec2072": {
+  "id": "e48afed30d66450e82a06fa045c1209699ec2072",
+  "source": "adzuna",
+  "external_id": "6000181124",
+  "url": "https://www.adzuna.com/details/6000181124?utm_medium=api&utm_source=53549fa7",
+  "title": "Travel Nurse RN - Emergency Room (ER) / Trauma - $2,822 per week in Lodi, CA",
+  "company": "Medical Solutions",
+  "location": "Lodi, San Joaquin County",
+  "remote": null,
+  "salary_min": 11288,
+  "salary_max": 11288,
+  "posted_at": "2026-12-11T15:24:37.000Z",
+  "score": 0,
+  "verdict": {
+   "prefilter": "no title/domain keyword"
+  },
+  "first_seen_at": "2026-12-12T05:48:59.156Z"
+ },
+ "210478e88698089eac68fd7d97a2773d1d1c6fac": {
+  "id": "210478e88698089eac68fd7d97a2773d1d1c6fac",
+  "source": "adzuna",
+  "external_id": "6000181076",
+  "url": "https://www.adzuna.com/details/6000181076?utm_medium=api&utm_source=53549fa7",
+  "title": "Travel Nurse RN - Emergency Room (ER) / Trauma - $2,822 per week in Lodi, CA",
+  "company": "TravelNurseSource",
+  "location": "Lodi, San Joaquin County",
+  "remote": null,
+  "salary_min": 11288,
+  "salary_max": 11288,
+  "posted_at": "2026-12-11T15:24:37.000Z",
+  "score": 0,
+  "verdict": {
+   "prefilter": "no title/domain keyword"
+  },
+  "first_seen_at": "2026-12-12T05:48:59.156Z"
+ },
+ "56c00fcc5fb979f2da0fb77f3b5a887ce4decc29": {
+  "id": "56c00fcc5fb979f2da0fb77f3b5a887ce4decc29",
+  "source": "adzuna",
+  "external_id": "6000112008",
+  "url": "https://www.adzuna.com/details/6000112008?utm_medium=api&utm_source=53549fa7",
+  "title": "Travel Nurse RN - Emergency Room (ER) / Trauma - $2,688 per week in Lodi, CA",
+  "company": "TravelNurseSource",
+  "location": "Lodi, San Joaquin County",
+  "remote": null,
+  "salary_min": 10752,
+  "salary_max": 10752,
+  "posted_at": "2026-12-11T15:14:11.000Z",
+  "score": 0,
+  "verdict": {
+   "prefilter": "no title/domain keyword"
+  },
+  "first_seen_at": "2026-12-12T05:48:59.156Z"
+ },
+ "d9af3f3e464686583dceaf18ae488e858fa096f6": {
+  "id": "d9af3f3e464686583dceaf18ae488e858fa096f6",
+  "source": "adzuna",
+  "external_id": "6000111975",
+  "url": "https://www.adzuna.com/details/6000111975?utm_medium=api&utm_source=53549fa7",
+  "title": "Travel Nurse RN - Emergency Room (ER) / Trauma - $2,688 per week in Lodi, CA",
+  "company": "Medical Solutions",
+  "location": "Lodi, San Joaquin County",
+  "remote": null,
+  "salary_min": 10752,
+  "salary_max": 10752,
+  "posted_at": "2026-12-11T15:14:11.000Z",
+  "score": 0,
+  "verdict": {
+   "prefilter": "no title/domain keyword"
+  },
+  "first_seen_at": "2026-12-12T05:48:59.156Z"
+ },
+ "dc4bd18a62a7273c17ed75d0009414fd77dd6aea": {
+  "id": "dc4bd18a62a7273c17ed75d0009414fd77dd6aea",
+  "source": "adzuna",
+  "external_id": "6000110840",
+  "url": "https://www.adzuna.com/details/6000110840?utm_medium=api&utm_source=53549fa7",
+  "title": "Travel Nurse RN - Neonatal Intensive Care Unit - $3,091 per week in Lodi, CA",
+  "company": "TravelNurseSource",
+  "location": "Lodi, San Joaquin County",
+  "remote": null,
+  "salary_min": 12364,
+  "salary_max": 12364,
+  "posted_at": "2026-12-11T15:13:59.000Z",
+  "score": 0,
+  "verdict": {
+   "prefilter": "no title/domain keyword"
+  },
+  "first_seen_at": "2026-12-12T05:48:59.156Z"
+ },
+ "7d87aa2dc4ed85a9baf67094f5101326059bd5ab": {
+  "id": "7d87aa2dc4ed85a9baf67094f5101326059bd5ab",
+  "source": "adzuna",
+  "external_id": "6000110834",
+  "url": "https://www.adzuna.com/details/6000110834?utm_medium=api&utm_source=53549fa7",
+  "title": "Travel Nurse RN - Neonatal Intensive Care Unit - $3,091 per week in Lodi, CA",
+  "company": "Medical Solutions",
+  "location": "Lodi, San Joaquin County",
+  "remote": null,
+  "salary_min": 12364,
+  "salary_max": 12364,
+  "posted_at": "2026-12-11T15:13:58.000Z",
+  "score": 0,
+  "verdict": {
+   "prefilter": "no title/domain keyword"
+  },
+  "first_seen_at": "2026-12-12T05:48:59.156Z"
+ },
+ "36a3494d5bf29c597ce45c2d604fe99b70df52a9": {
+  "id": "36a3494d5bf29c597ce45c2d604fe99b70df52a9",
+  "source": "adzuna",
+  "external_id": "6000183964",
+  "url": "https://www.adzuna.com/details/6000183964?utm_medium=api&utm_source=53549fa7",
+  "title": "Travel Nurse RN - Medical-Surgical - $2,284 per week in Fairfield, CA",
+  "company": "Medical Solutions",
+  "location": "Fairfield, Solano County",
+  "remote": null,
+  "salary_min": 9136,
+  "salary_max": 9136,
+  "posted_at": "2026-12-11T15:25:01.000Z",
+  "score": 0,
+  "verdict": {
+   "prefilter": "no title/domain keyword"
+  },
+  "first_seen_at": "2026-12-12T05:48:59.156Z"
+ },
+ "ec99388b56f75ab0f263009eb29b8354d9a9f713": {
+  "id": "ec99388b56f75ab0f263009eb29b8354d9a9f713",
+  "source": "adzuna",
+  "external_id": "6000183974",
+  "url": "https://www.adzuna.com/details/6000183974?utm_medium=api&utm_source=53549fa7",
+  "title": "Travel Nurse RN - Medical-Surgical - $2,284 per week in Fairfield, CA",
+  "company": "TravelNurseSource",
+  "location": "Fairfield, Solano County",
+  "remote": null,
+  "salary_min": 9136,
+  "salary_max": 9136,
+  "posted_at": "2026-12-11T15:25:01.000Z",
+  "score": 0,
+  "verdict": {
+   "prefilter": "no title/domain keyword"
+  },
+  "first_seen_at": "2026-12-12T05:48:59.156Z"
+ },
+ "42fd4408df0373b06982c4d790d154440a1bee15": {
+  "id": "42fd4408df0373b06982c4d790d154440a1bee15",
+  "source": "adzuna",
+  "external_id": "6000181885",
+  "url": "https://www.adzuna.com/details/6000181885?utm_medium=api&utm_source=53549fa7",
+  "title": "Travel Nurse RN - Operating Room - $3,072 per week in Vacaville, CA",
+  "company": "TravelNurseSource",
+  "location": "Vacaville, Solano County",
+  "remote": null,
+  "salary_min": 12288,
+  "salary_max": 12288,
+  "posted_at": "2026-12-11T15:24:44.000Z",
+  "score": 0,
+  "verdict": {
+   "prefilter": "no title/domain keyword"
+  },
+  "first_seen_at": "2026-12-12T05:48:59.156Z"
+ },
+ "a2231f0bb365949921661ca5987922606f647392": {
+  "id": "a2231f0bb365949921661ca5987922606f647392",
+  "source": "adzuna",
+  "external_id": "6000181826",
+  "url": "https://www.adzuna.com/details/6000181826?utm_medium=api&utm_source=53549fa7",
+  "title": "Travel Nurse RN - Operating Room - $3,072 per week in Vacaville, CA",
+  "company": "Medical Solutions",
+  "location": "Vacaville, Solano County",
+  "remote": null,
+  "salary_min": 12288,
+  "salary_max": 12288,
+  "posted_at": "2026-12-11T15:24:43.000Z",
+  "score": 0,
+  "verdict": {
+   "prefilter": "no title/domain keyword"
+  },
+  "first_seen_at": "2026-12-12T05:48:59.156Z"
+ },
+ "2f69851112846b512619770671d471f8931fdf20": {
+  "id": "2f69851112846b512619770671d471f8931fdf20",
+  "source": "workday:sutterhealth",
+  "external_id": "R-148957",
+  "url": "https://sutterhealth.wd1.myworkdayjobs.com/en-US/SH/job/Folsom/Radiologic-Technologist_R-148957",
+  "title": "Radiologic Technologist",
+  "company": "Sutter Health",
+  "location": "Folsom",
+  "remote": null,
+  "salary_min": 123926,
+  "salary_max": 173472,
+  "posted_at": "2026-12-11T00:00:00.000Z",
+  "score": 0,
+  "verdict": {
+   "prefilter": "no title/domain keyword"
+  },
+  "first_seen_at": "2026-12-12T05:48:59.156Z"
+ },
+ "d3b7a595afe2226f8a7adbdd84d3e081a2f557b1": {
+  "id": "d3b7a595afe2226f8a7adbdd84d3e081a2f557b1",
+  "source": "workday:sutterhealth",
+  "external_id": "R-148442",
+  "url": "https://sutterhealth.wd1.myworkdayjobs.com/en-US/SH/job/Sacramento/Lab-Info-Systems--LIS--Specialist---Clinical-Laboratory-Scientist_R-148442",
+  "title": "Lab Info Systems (LIS) Specialist - Clinical Laboratory Scientist",
+  "company": "Sutter Health",
+  "location": "Sacramento",
+  "remote": null,
+  "salary_min": 137592,
+  "salary_max": 192629,
+  "posted_at": "2026-12-11T00:00:00.000Z",
+  "score": 0,
+  "verdict": {
+   "prefilter": "no title/domain keyword"
+  },
+  "first_seen_at": "2026-12-12T05:48:59.156Z"
+ },
+ "81f18dde8521ae61f67b4b3ac4ad3e879361e114": {
+  "id": "81f18dde8521ae61f67b4b3ac4ad3e879361e114",
+  "source": "workday:sutterhealth",
+  "external_id": "R-148466",
+  "url": "https://sutterhealth.wd1.myworkdayjobs.com/en-US/SH/job/Sacramento/Supervisor--Ambulatory-Pharmacy_R-148466",
+  "title": "Supervisor, Ambulatory Pharmacy",
+  "company": "Sutter Health",
+  "location": "Sacramento",
+  "remote": null,
+  "salary_min": 218317,
+  "salary_max": 305635,
+  "posted_at": "2026-12-10T00:00:00.000Z",
+  "score": 0,
+  "verdict": {
+   "prefilter": "no title/domain keyword"
+  },
+  "first_seen_at": "2026-12-12T05:48:59.156Z"
  }
 }
