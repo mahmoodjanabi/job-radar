@@ -18586,5 +18586,113 @@
    "prefilter": "no title/domain keyword"
   },
   "first_seen_at": "2026-12-12T05:48:59.156Z"
+ },
+ "5efc7bdc3892ef0e9e7263a8e316f20c1c23a699": {
+  "id": "5efc7bdc3892ef0e9e7263a8e316f20c1c23a699",
+  "source": "adzuna",
+  "external_id": "6001206213",
+  "url": "https://www.adzuna.com/land/ad/6001206213?se=Lic5oXf28RGtX7yeciEipw&utm_medium=api&utm_source=53549fa7&v=ED5B0EE5BD5A5806547EF01CF861BB2247E6B3B6",
+  "title": "Director - Journey Transformation and Service Design",
+  "company": "Humana",
+  "location": "Sacramento, Sacramento County",
+  "remote": null,
+  "salary_min": 167017,
+  "salary_max": 167017,
+  "posted_at": "2026-12-12T07:59:57.000Z",
+  "score": 0,
+  "verdict": {
+   "prefilter": "no title/domain keyword"
+  },
+  "first_seen_at": "2026-12-12T22:02:22.272Z"
+ },
+ "e65d721c6e61c3698b5da544d6a636f686c86a44": {
+  "id": "e65d721c6e61c3698b5da544d6a636f686c86a44",
+  "source": "adzuna",
+  "external_id": "6000961818",
+  "url": "https://www.adzuna.com/details/6000961818?utm_medium=api&utm_source=53549fa7",
+  "title": "Remote Licensed Marriage and Family Therapist (LMFT) - Full-Time Position",
+  "company": "Focus Psychotherapy, Inc.",
+  "location": "Sacramento, Sacramento County",
+  "remote": null,
+  "salary_min": 80000,
+  "salary_max": 100000,
+  "posted_at": "2026-12-12T05:00:58.000Z",
+  "score": 0,
+  "verdict": {
+   "prefilter": "no title/domain keyword"
+  },
+  "first_seen_at": "2026-12-12T22:02:22.272Z"
+ },
+ "b1c824ac5c007e13b523fe2fef767dca6cfcaac1": {
+  "id": "b1c824ac5c007e13b523fe2fef767dca6cfcaac1",
+  "source": "adzuna",
+  "external_id": "6000958487",
+  "url": "https://www.adzuna.com/details/6000958487?utm_medium=api&utm_source=53549fa7",
+  "title": "Remote Licensed Mental Health Counselor – Telehealth Services",
+  "company": "Complete Psychological Clinic",
+  "location": "Sacramento, Sacramento County",
+  "remote": null,
+  "salary_min": 115000,
+  "salary_max": 130000,
+  "posted_at": "2026-12-12T04:55:35.000Z",
+  "score": 0,
+  "verdict": {
+   "prefilter": "no title/domain keyword"
+  },
+  "first_seen_at": "2026-12-12T22:02:22.272Z"
+ },
+ "ea5bfb04bb5268c9929ceef7da642143bd753c56": {
+  "id": "ea5bfb04bb5268c9929ceef7da642143bd753c56",
+  "source": "adzuna",
+  "external_id": "6001371884",
+  "url": "https://www.adzuna.com/land/ad/6001371884?se=xBg7rnf28RGSCe0hnxOY1A&utm_medium=api&utm_source=53549fa7&v=8A7B57D26347B38207EDD7DE240248ACFD9EC575",
+  "title": "Stroke Program Coordinator",
+  "company": "Marshall Medical Center",
+  "location": "Placerville, El Dorado County",
+  "remote": null,
+  "salary_min": 18200,
+  "salary_max": 22378,
+  "posted_at": "2026-12-12T10:43:54.000Z",
+  "score": 0,
+  "verdict": {
+   "prefilter": "no title/domain keyword"
+  },
+  "first_seen_at": "2026-12-12T22:02:22.272Z"
+ },
+ "d76298bcf7f6d496f4bc3212c08be81cea2c0740": {
+  "id": "d76298bcf7f6d496f4bc3212c08be81cea2c0740",
+  "source": "adzuna",
+  "external_id": "6001207997",
+  "url": "https://www.adzuna.com/land/ad/6001207997?se=xBg7rnf28RGSCe0hnxOY1A&utm_medium=api&utm_source=53549fa7&v=5BE671F4FBC9439DCA8B445992EF282EE9C8DC6D",
+  "title": "Oracle Health Federal Consulting Technical Project Manager",
+  "company": "Oracle",
+  "location": "Sacramento, Sacramento County",
+  "remote": null,
+  "salary_min": 132969,
+  "salary_max": 132969,
+  "posted_at": "2026-12-12T08:02:36.000Z",
+  "score": 0,
+  "verdict": {
+   "prefilter": "no title/domain keyword"
+  },
+  "first_seen_at": "2026-12-12T22:02:22.272Z"
+ },
+ "5df571bb81714d24da418f0d0dabf3ea2ae64ff5": {
+  "id": "5df571bb81714d24da418f0d0dabf3ea2ae64ff5",
+  "source": "workday:sutterhealth",
+  "external_id": "R-148732",
+  "url": "https://sutterhealth.wd1.myworkdayjobs.com/en-US/SH/job/Auburn/Nursing-Assistant--Medical-Telemetry_R-148732",
+  "title": "Nursing Assistant, Medical Telemetry",
+  "company": "Sutter Health",
+  "location": "Auburn",
+  "remote": null,
+  "salary_min": 55286,
+  "salary_max": 67392,
+  "posted_at": "2026-12-11T00:00:00.000Z",
+  "score": 0,
+  "verdict": {
+   "prefilter": "no title/domain keyword"
+  },
+  "first_seen_at": "2026-12-12T22:02:22.272Z"
  }
 }
