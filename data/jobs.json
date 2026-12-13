@@ -18694,5 +18694,59 @@
    "prefilter": "no title/domain keyword"
   },
   "first_seen_at": "2026-12-12T22:02:22.272Z"
+ },
+ "b333a3dae322363efa7cbc5d11b561d437079950": {
+  "id": "b333a3dae322363efa7cbc5d11b561d437079950",
+  "source": "adzuna",
+  "external_id": "6002260027",
+  "url": "https://www.adzuna.com/land/ad/6002260027?se=mDUR1ff28RGcAfCyj9Z6Fg&utm_medium=api&utm_source=53549fa7&v=F8D6E23F46A4A925FE998A120022A84EFED9C904",
+  "title": "Senior Business Analyst (Public-sector healthcare / MITA)",
+  "company": "Jobot",
+  "location": "Sacramento, Sacramento County",
+  "remote": null,
+  "salary_min": 104000,
+  "salary_max": 145600,
+  "posted_at": "2026-12-13T03:40:55.000Z",
+  "score": 0,
+  "verdict": {
+   "prefilter": "no title/domain keyword"
+  },
+  "first_seen_at": "2026-12-13T13:19:46.611Z"
+ },
+ "55a01114552b53be24da61992e536044071e53d0": {
+  "id": "55a01114552b53be24da61992e536044071e53d0",
+  "source": "adzuna",
+  "external_id": "6002047980",
+  "url": "https://www.adzuna.com/details/6002047980?utm_medium=api&utm_source=53549fa7",
+  "title": "Utilization Management Nurse 3",
+  "company": "TALENT Software Services",
+  "location": "Mather, Sacramento County",
+  "remote": null,
+  "salary_min": 93600,
+  "salary_max": 104000,
+  "posted_at": "2026-12-12T23:01:40.000Z",
+  "score": 0,
+  "verdict": {
+   "prefilter": "no title/domain keyword"
+  },
+  "first_seen_at": "2026-12-13T13:19:46.611Z"
+ },
+ "31b3c10a1aeec3133ea54d7538eeb888b7ddf088": {
+  "id": "31b3c10a1aeec3133ea54d7538eeb888b7ddf088",
+  "source": "adzuna",
+  "external_id": "6002526190",
+  "url": "https://www.adzuna.com/land/ad/6002526190?se=iJh_1_f28RGj6o5JssM-ew&utm_medium=api&utm_source=53549fa7&v=2A5625104762C422A70CCCA2D0187E4825F34D54",
+  "title": "Manager, Medical Affairs Congress Planning and Execution (CNS)",
+  "company": "Otsuka America Pharmaceutical Inc.",
+  "location": "Sacramento, Sacramento County",
+  "remote": null,
+  "salary_min": 158069,
+  "salary_max": 158069,
+  "posted_at": "2026-12-13T08:02:12.000Z",
+  "score": 0,
+  "verdict": {
+   "prefilter": "no title/domain keyword"
+  },
+  "first_seen_at": "2026-12-13T13:19:46.611Z"
  }
 }
