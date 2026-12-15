@@ -18838,5 +18838,77 @@
    "prefilter": "no title/domain keyword"
   },
   "first_seen_at": "2026-12-14T07:48:24.009Z"
+ },
+ "c5b23bb454d6f8d65ef7d2033f03a1beeeed65c1": {
+  "id": "c5b23bb454d6f8d65ef7d2033f03a1beeeed65c1",
+  "source": "adzuna",
+  "external_id": "6004377890",
+  "url": "https://www.adzuna.com/details/6004377890?utm_medium=api&utm_source=53549fa7",
+  "title": "Utilization Management Nurse 3",
+  "company": "TALENT Software Services",
+  "location": "Mather, Sacramento County",
+  "remote": null,
+  "salary_min": 93600,
+  "salary_max": 104000,
+  "posted_at": "2026-12-14T20:03:40.000Z",
+  "score": 0,
+  "verdict": {
+   "prefilter": "no title/domain keyword"
+  },
+  "first_seen_at": "2026-12-15T10:01:21.321Z"
+ },
+ "60fd7c525d84476ede7088389934e039f225cf33": {
+  "id": "60fd7c525d84476ede7088389934e039f225cf33",
+  "source": "adzuna",
+  "external_id": "6003720536",
+  "url": "https://www.adzuna.com/land/ad/6003720536?se=MIqlaG748RGt2fHsBApLDQ&utm_medium=api&utm_source=53549fa7&v=434A5BC20B936A57BC9058BB75E2C9A342DEB596",
+  "title": "Surgical Onsite Specialist - Sacramento, CA",
+  "company": "Medtronic",
+  "location": "Sacramento, Sacramento County",
+  "remote": null,
+  "salary_min": 87670,
+  "salary_max": 87670,
+  "posted_at": "2026-12-14T08:02:00.000Z",
+  "score": 0,
+  "verdict": {
+   "prefilter": "no title/domain keyword"
+  },
+  "first_seen_at": "2026-12-15T10:01:21.321Z"
+ },
+ "1fe41b9e408319564300a585eb7e96e8b4340055": {
+  "id": "1fe41b9e408319564300a585eb7e96e8b4340055",
+  "source": "adzuna",
+  "external_id": "6003720539",
+  "url": "https://www.adzuna.com/land/ad/6003720539?se=MIqlaG748RGt2fHsBApLDQ&utm_medium=api&utm_source=53549fa7&v=231FFA0721B817BC333E619171FE51C0325E9A9C",
+  "title": "AiBLE Strategic Sales Representative III - Sacramento / San Francisco, CA / Reno, NV",
+  "company": "Medtronic",
+  "location": "Sacramento, Sacramento County",
+  "remote": null,
+  "salary_min": 105311,
+  "salary_max": 105311,
+  "posted_at": "2026-12-14T08:02:00.000Z",
+  "score": 0,
+  "verdict": {
+   "prefilter": "no title/domain keyword"
+  },
+  "first_seen_at": "2026-12-15T10:01:21.321Z"
+ },
+ "ba4babac2f06ca5ebaecb2bc69c320a4afb342f7": {
+  "id": "ba4babac2f06ca5ebaecb2bc69c320a4afb342f7",
+  "source": "adzuna",
+  "external_id": "6003720504",
+  "url": "https://www.adzuna.com/land/ad/6003720504?se=MIqlaG748RGt2fHsBApLDQ&utm_medium=api&utm_source=53549fa7&v=7963D9EAE6FC087D59115538D2A2A45E1175E6EF",
+  "title": "Procedure Development Representative - CA/NV/AZ/HI/OR",
+  "company": "Medtronic",
+  "location": "Sacramento, Sacramento County",
+  "remote": null,
+  "salary_min": 99926,
+  "salary_max": 99926,
+  "posted_at": "2026-12-14T08:01:59.000Z",
+  "score": 0,
+  "verdict": {
+   "prefilter": "no title/domain keyword"
+  },
+  "first_seen_at": "2026-12-15T10:01:21.321Z"
  }
 }
