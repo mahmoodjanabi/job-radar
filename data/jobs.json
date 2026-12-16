@@ -18910,5 +18910,215 @@
    "prefilter": "no title/domain keyword"
   },
   "first_seen_at": "2026-12-15T10:01:21.321Z"
+ },
+ "6fdb475af1a944fbd30089e25397b653d5ae744c": {
+  "id": "6fdb475af1a944fbd30089e25397b653d5ae744c",
+  "source": "adzuna",
+  "external_id": "6005865607",
+  "url": "https://www.adzuna.com/details/6005865607?utm_medium=api&utm_source=53549fa7",
+  "title": "Interior Design Manager",
+  "company": "Eskaton Careers",
+  "location": "Carmichael, Sacramento County",
+  "remote": null,
+  "salary_min": 85000,
+  "salary_max": 130000,
+  "posted_at": "2026-12-16T00:32:59.000Z",
+  "score": 0,
+  "verdict": {
+   "prefilter": "no title/domain keyword"
+  },
+  "first_seen_at": "2026-12-16T05:54:21.466Z"
+ },
+ "e5175678ed028cea4a86367f80d6693311497cea": {
+  "id": "e5175678ed028cea4a86367f80d6693311497cea",
+  "source": "adzuna",
+  "external_id": "6005757523",
+  "url": "https://www.adzuna.com/land/ad/6005757523?se=zABHFxX58RGqHfzX757Zeg&utm_medium=api&utm_source=53549fa7&v=E2F76B6D35C2A2CCE66BC716BFB0F77DB1EFFC57",
+  "title": "Electrical Designer - Healthcare",
+  "company": "Harley Ellis Devereaux",
+  "location": "Sacramento, Sacramento County",
+  "remote": null,
+  "salary_min": 78240,
+  "salary_max": 78240,
+  "posted_at": "2026-12-15T23:03:22.000Z",
+  "score": 0,
+  "verdict": {
+   "prefilter": "salary max 78240 < floor"
+  },
+  "first_seen_at": "2026-12-16T05:54:21.466Z"
+ },
+ "87c4987814a2e3431f6a0536486879ecb4d3b2d2": {
+  "id": "87c4987814a2e3431f6a0536486879ecb4d3b2d2",
+  "source": "adzuna",
+  "external_id": "6005600389",
+  "url": "https://www.adzuna.com/land/ad/6005600389?se=zABHFxX58RGqHfzX757Zeg&utm_medium=api&utm_source=53549fa7&v=B037A159189E0C9E5083DFECDAE955E81BE25380",
+  "title": "Utilization Management Nurse 3",
+  "company": "TALENT Software Services",
+  "location": "Mather, Sacramento County",
+  "remote": null,
+  "salary_min": 93600,
+  "salary_max": 104000,
+  "posted_at": "2026-12-15T20:08:41.000Z",
+  "score": 0,
+  "verdict": {
+   "prefilter": "no title/domain keyword"
+  },
+  "first_seen_at": "2026-12-16T05:54:21.466Z"
+ },
+ "c13f61f21ebf95443b2bcf848d6506e1fb7fb688": {
+  "id": "c13f61f21ebf95443b2bcf848d6506e1fb7fb688",
+  "source": "adzuna",
+  "external_id": "6005020874",
+  "url": "https://www.adzuna.com/land/ad/6005020874?se=zABHFxX58RGqHfzX757Zeg&utm_medium=api&utm_source=53549fa7&v=2E309721CFE1F9B2E24B6B39C18B3F0163FF52FC",
+  "title": "Health Industry - Appeals & Grievances Manager",
+  "company": "Accenture",
+  "location": "Sacramento, Sacramento County",
+  "remote": null,
+  "salary_min": 238134,
+  "salary_max": 238134,
+  "posted_at": "2026-12-15T07:56:44.000Z",
+  "score": 0,
+  "verdict": {
+   "prefilter": "no title/domain keyword"
+  },
+  "first_seen_at": "2026-12-16T05:54:21.466Z"
+ },
+ "d1f773399f54e4c5ab915c5805d66e04e43f9333": {
+  "id": "d1f773399f54e4c5ab915c5805d66e04e43f9333",
+  "source": "adzuna",
+  "external_id": "5991866237",
+  "url": "https://www.adzuna.com/land/ad/5991866237?se=FihuGhX58RGasIjh1W7pVw&utm_medium=api&utm_source=53549fa7&v=273AF33C475CB16FD6DB308334EB9AEA63F0342D",
+  "title": "Cost Estimator",
+  "company": "Essel",
+  "location": "Folsom, Sacramento County",
+  "remote": null,
+  "salary_min": 125307,
+  "salary_max": 125307,
+  "posted_at": "2026-12-05T22:35:30.000Z",
+  "score": 0,
+  "verdict": {
+   "prefilter": "no title/domain keyword"
+  },
+  "first_seen_at": "2026-12-16T05:54:21.466Z"
+ },
+ "a65f0b443ad888d4c8032841fae47a8022d24227": {
+  "id": "a65f0b443ad888d4c8032841fae47a8022d24227",
+  "source": "workday:sutterhealth",
+  "external_id": "R-149995",
+  "url": "https://sutterhealth.wd1.myworkdayjobs.com/en-US/SH/job/Sacramento/Licensed-Vocational-Nurse--IV-Certified---Urgent-Care_R-149995",
+  "title": "Licensed Vocational Nurse (IV Certified), Urgent Care",
+  "company": "Sutter Health",
+  "location": "Sacramento",
+  "remote": null,
+  "salary_min": 81474,
+  "salary_max": 114046,
+  "posted_at": "2026-12-15T00:00:00.000Z",
+  "score": 0,
+  "verdict": {
+   "prefilter": "no title/domain keyword"
+  },
+  "first_seen_at": "2026-12-16T05:54:21.466Z"
+ },
+ "354f45238744508ba9472225fc9e38e680373762": {
+  "id": "354f45238744508ba9472225fc9e38e680373762",
+  "source": "workday:sutterhealth",
+  "external_id": "R-147352",
+  "url": "https://sutterhealth.wd1.myworkdayjobs.com/en-US/SH/job/Sacramento/Surgical-Technician-II--Labor-and-Delivery_R-147352",
+  "title": "Surgical Technician II, Labor and Delivery",
+  "company": "Sutter Health",
+  "location": "Sacramento",
+  "remote": null,
+  "salary_min": 93038,
+  "salary_max": 130250,
+  "posted_at": "2026-12-15T00:00:00.000Z",
+  "score": 0,
+  "verdict": {
+   "prefilter": "no title/domain keyword"
+  },
+  "first_seen_at": "2026-12-16T05:54:21.466Z"
+ },
+ "a4c3fde6a13aaddc1fcc2dd18808ce1aa9f110a3": {
+  "id": "a4c3fde6a13aaddc1fcc2dd18808ce1aa9f110a3",
+  "source": "workday:sutterhealth",
+  "external_id": "R-139308",
+  "url": "https://sutterhealth.wd1.myworkdayjobs.com/en-US/SH/job/Sacramento/CT-Technologist_R-139308",
+  "title": "CT Technologist",
+  "company": "Sutter Health",
+  "location": "Sacramento",
+  "remote": null,
+  "salary_min": 126360,
+  "salary_max": 176904,
+  "posted_at": "2026-12-15T00:00:00.000Z",
+  "score": 0,
+  "verdict": {
+   "prefilter": "no title/domain keyword"
+  },
+  "first_seen_at": "2026-12-16T05:54:21.466Z"
+ },
+ "ab5445b3a5f842960e8218e49dcd65547de6696f": {
+  "id": "ab5445b3a5f842960e8218e49dcd65547de6696f",
+  "source": "workday:sutterhealth",
+  "external_id": "R-145053",
+  "url": "https://sutterhealth.wd1.myworkdayjobs.com/en-US/SH/job/Sacramento/Transfer---Referral-Specialist-II_R-145053-1",
+  "title": "Transfer & Referral Specialist II",
+  "company": "Sutter Health",
+  "location": "Sacramento",
+  "remote": null,
+  "salary_min": 58240,
+  "salary_max": 109325,
+  "posted_at": "2026-12-15T00:00:00.000Z",
+  "score": 0,
+  "verdict": {
+   "prefilter": "no title/domain keyword"
+  },
+  "first_seen_at": "2026-12-16T05:54:21.466Z"
+ },
+ "b51f788d982617e9c863a29993d5c50be84dfa37": {
+  "id": "b51f788d982617e9c863a29993d5c50be84dfa37",
+  "source": "workday:sutterhealth",
+  "external_id": "R-137947",
+  "url": "https://sutterhealth.wd1.myworkdayjobs.com/en-US/SH/job/Sacramento/Clinical-Documentation-Integrity-Coding-Quality-Liasion_R-137947",
+  "title": "Clinical Documentation Integrity Coding Quality Liasion",
+  "company": "Sutter Health",
+  "location": "Sacramento",
+  "remote": true,
+  "salary_min": 132579,
+  "salary_max": 198848,
+  "posted_at": "2026-12-15T00:00:00.000Z",
+  "score": 0,
+  "verdict": {
+   "prefilter": "no title/domain keyword"
+  },
+  "first_seen_at": "2026-12-16T05:54:21.466Z"
+ },
+ "6389ce6d9f98c4b8dfdc8b78e16c9c6bec74ae90": {
+  "id": "6389ce6d9f98c4b8dfdc8b78e16c9c6bec74ae90",
+  "source": "adzuna",
+  "external_id": "6005408218",
+  "url": "https://www.adzuna.com/details/6005408218?utm_medium=api&utm_source=53549fa7",
+  "title": "Senior Healthcare Project Manager (Clinical Operations & IT)",
+  "company": "TEKsystems",
+  "location": "Fairfield, Solano County",
+  "remote": null,
+  "salary_min": 162351,
+  "salary_max": 162351,
+  "posted_at": "2026-12-15T15:42:39.000Z",
+  "score": 15,
+  "verdict": {
+   "role_fit": "excluded",
+   "work_mode": "onsite",
+   "location_ok": false,
+   "salary_ok": true,
+   "salary_note": "162351 - 162351",
+   "seniority": "senior",
+   "score": 15,
+   "summary": "Senior Healthcare Project Manager focused on clinical operations & IT transformation; excluded because role emphasizes IT/regulatory compliance project management rather than healthcare facility planning, design, or equipment planning.",
+   "concerns": [
+    "onsite in Fairfield (not in acceptable cities)",
+    "clinical operations & IT focus",
+    "regulatory compliance/transformation driver"
+   ]
+  },
+  "first_seen_at": "2026-12-16T05:54:21.466Z"
  }
 }
