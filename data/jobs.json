@@ -19174,5 +19174,41 @@
    "prefilter": "no title/domain keyword"
   },
   "first_seen_at": "2026-12-16T17:07:54.339Z"
+ },
+ "fa0e3756a91323c203fb25053156f6b2d443f7be": {
+  "id": "fa0e3756a91323c203fb25053156f6b2d443f7be",
+  "source": "workday:sutterhealth",
+  "external_id": "R-146739",
+  "url": "https://sutterhealth.wd1.myworkdayjobs.com/en-US/SH/job/Roseville/Nurse-Manager--CVICU_R-146739",
+  "title": "Nurse Manager, CVICU",
+  "company": "Sutter Health",
+  "location": "Roseville",
+  "remote": null,
+  "salary_min": 200096,
+  "salary_max": 320153,
+  "posted_at": "2026-12-16T00:00:00.000Z",
+  "score": 0,
+  "verdict": {
+   "prefilter": "no title/domain keyword"
+  },
+  "first_seen_at": "2026-12-16T23:59:53.593Z"
+ },
+ "0bd05663d3188a2411d4f7f2d15fc9ceffbb01b5": {
+  "id": "0bd05663d3188a2411d4f7f2d15fc9ceffbb01b5",
+  "source": "workday:sutterhealth",
+  "external_id": "R-149992",
+  "url": "https://sutterhealth.wd1.myworkdayjobs.com/en-US/SH/job/Sacramento/Clinical-Nurse-Educator-III-NE_R-149992",
+  "title": "Clinical Nurse Educator III-NE",
+  "company": "Sutter Health",
+  "location": "Sacramento",
+  "remote": null,
+  "salary_min": 188760,
+  "salary_max": 264264,
+  "posted_at": "2026-12-16T00:00:00.000Z",
+  "score": 0,
+  "verdict": {
+   "prefilter": "no title/domain keyword"
+  },
+  "first_seen_at": "2026-12-16T23:59:53.593Z"
  }
 }
