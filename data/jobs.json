@@ -19120,5 +19120,59 @@
    ]
   },
   "first_seen_at": "2026-12-16T05:54:21.466Z"
+ },
+ "21fbbd602ab1b6751861417bc50e53e44ba11c78": {
+  "id": "21fbbd602ab1b6751861417bc50e53e44ba11c78",
+  "source": "adzuna",
+  "external_id": "6006403634",
+  "url": "https://www.adzuna.com/land/ad/6006403634?se=YDbRMnP58RGYZdYn1sd99w&utm_medium=api&utm_source=53549fa7&v=6FAFEFCEB2BCBE24C743919707079BD39FCE0BED",
+  "title": "Training Delivery Specialist III",
+  "company": "Sutter Health",
+  "location": "Sacramento, Sacramento County",
+  "remote": null,
+  "salary_min": 105725,
+  "salary_max": 105725,
+  "posted_at": "2026-12-16T08:08:28.000Z",
+  "score": 0,
+  "verdict": {
+   "prefilter": "no title/domain keyword"
+  },
+  "first_seen_at": "2026-12-16T17:07:54.339Z"
+ },
+ "4c1680aff3669e7c9f536ede1fed65cfd6697029": {
+  "id": "4c1680aff3669e7c9f536ede1fed65cfd6697029",
+  "source": "adzuna",
+  "external_id": "6006949878",
+  "url": "https://www.adzuna.com/land/ad/6006949878?se=gJuuNHP58RG_c5aSAD5nDw&utm_medium=api&utm_source=53549fa7&v=82DEA50CDB1E84AAD00ABC112B994796021B9E41",
+  "title": "Data Integration Manager",
+  "company": "Compunnel Inc.",
+  "location": "Florin, Sacramento County",
+  "remote": null,
+  "salary_min": 96831,
+  "salary_max": 96831,
+  "posted_at": "2026-12-16T12:03:10.000Z",
+  "score": 0,
+  "verdict": {
+   "prefilter": "no title/domain keyword"
+  },
+  "first_seen_at": "2026-12-16T17:07:54.339Z"
+ },
+ "14bc51bf1332ee5eca0df3eed151dfd1c9f8a813": {
+  "id": "14bc51bf1332ee5eca0df3eed151dfd1c9f8a813",
+  "source": "adzuna",
+  "external_id": "6006361943",
+  "url": "https://www.adzuna.com/land/ad/6006361943?se=gJuuNHP58RG_c5aSAD5nDw&utm_medium=api&utm_source=53549fa7&v=B3B634D4848AE3A1CB56967829E1B42019FE4576",
+  "title": "Kaiser Field Clinical Coordinator, Endoscopy",
+  "company": "Fujifilm",
+  "location": "Sacramento, Sacramento County",
+  "remote": null,
+  "salary_min": 94046,
+  "salary_max": 94046,
+  "posted_at": "2026-12-16T07:59:42.000Z",
+  "score": 0,
+  "verdict": {
+   "prefilter": "no title/domain keyword"
+  },
+  "first_seen_at": "2026-12-16T17:07:54.339Z"
  }
 }
