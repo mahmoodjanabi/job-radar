@@ -19210,5 +19210,113 @@
    "prefilter": "no title/domain keyword"
   },
   "first_seen_at": "2026-12-16T23:59:53.593Z"
+ },
+ "1bb03c11a25a83f2b8fb215a7e0b78e11fa6ffbf": {
+  "id": "1bb03c11a25a83f2b8fb215a7e0b78e11fa6ffbf",
+  "source": "adzuna",
+  "external_id": "6007712454",
+  "url": "https://www.adzuna.com/details/6007712454?utm_medium=api&utm_source=53549fa7",
+  "title": "Interior Design Coordinator - Healthcare",
+  "company": "Stantec",
+  "location": "Sacramento, Sacramento County",
+  "remote": null,
+  "salary_min": 99238,
+  "salary_max": 99238,
+  "posted_at": "2026-12-17T00:23:49.000Z",
+  "score": 0,
+  "verdict": {
+   "prefilter": "no title/domain keyword"
+  },
+  "first_seen_at": "2026-12-17T05:45:41.104Z"
+ },
+ "501956e0043b6aebebf132d8f361e761d981974b": {
+  "id": "501956e0043b6aebebf132d8f361e761d981974b",
+  "source": "adzuna",
+  "external_id": "6007436876",
+  "url": "https://www.adzuna.com/details/6007436876?utm_medium=api&utm_source=53549fa7",
+  "title": "Utilization Management Nurse 3",
+  "company": "TALENT Software Services",
+  "location": "Mather, Sacramento County",
+  "remote": null,
+  "salary_min": 93600,
+  "salary_max": 104000,
+  "posted_at": "2026-12-16T20:10:21.000Z",
+  "score": 0,
+  "verdict": {
+   "prefilter": "no title/domain keyword"
+  },
+  "first_seen_at": "2026-12-17T05:45:41.104Z"
+ },
+ "f7ea950295fc355c90045baafaf57b0d39d33f10": {
+  "id": "f7ea950295fc355c90045baafaf57b0d39d33f10",
+  "source": "adzuna",
+  "external_id": "6005201118",
+  "url": "https://www.adzuna.com/land/ad/6005201118?se=eNoWCN358RGa8LM2JBXC2w&utm_medium=api&utm_source=53549fa7&v=16EC7940A1DD537A77E94F4B98A72224BB324DC9",
+  "title": "Interior Design Manager",
+  "company": "Eskaton Properties Incorporated",
+  "location": "Carmichael, Sacramento County",
+  "remote": null,
+  "salary_min": 86187,
+  "salary_max": 86187,
+  "posted_at": "2026-12-15T11:13:12.000Z",
+  "score": 0,
+  "verdict": {
+   "prefilter": "no title/domain keyword"
+  },
+  "first_seen_at": "2026-12-17T05:45:41.104Z"
+ },
+ "caf16631757b67f98703ec09c698fdf7fa54b6e4": {
+  "id": "caf16631757b67f98703ec09c698fdf7fa54b6e4",
+  "source": "workday:sutterhealth",
+  "external_id": "R-150172",
+  "url": "https://sutterhealth.wd1.myworkdayjobs.com/en-US/SH/job/Sacramento/Medical-Assistant-II--Cardiovascular-Surgery_R-150172",
+  "title": "Medical Assistant II, Cardiovascular Surgery",
+  "company": "Sutter Health",
+  "location": "Sacramento",
+  "remote": null,
+  "salary_min": 60902,
+  "salary_max": 85259,
+  "posted_at": "2026-12-16T00:00:00.000Z",
+  "score": 0,
+  "verdict": {
+   "prefilter": "no title/domain keyword"
+  },
+  "first_seen_at": "2026-12-17T05:45:41.104Z"
+ },
+ "f7900115f466c598a8af34c490180bd757eed3ea": {
+  "id": "f7900115f466c598a8af34c490180bd757eed3ea",
+  "source": "workday:sutterhealth",
+  "external_id": "R-137945",
+  "url": "https://sutterhealth.wd1.myworkdayjobs.com/en-US/SH/job/Sacramento/Clinical-Documentation-Specialist--Clinician_R-137945",
+  "title": "Clinical Documentation Specialist, Clinician",
+  "company": "Sutter Health",
+  "location": "Sacramento",
+  "remote": true,
+  "salary_min": 164986,
+  "salary_max": 216050,
+  "posted_at": "2026-12-16T00:00:00.000Z",
+  "score": 0,
+  "verdict": {
+   "prefilter": "no title/domain keyword"
+  },
+  "first_seen_at": "2026-12-17T05:45:41.104Z"
+ },
+ "08dd27c6385b20ed97441c0bc041e1b22a71c169": {
+  "id": "08dd27c6385b20ed97441c0bc041e1b22a71c169",
+  "source": "workday:sutterhealth",
+  "external_id": "R-149928",
+  "url": "https://sutterhealth.wd1.myworkdayjobs.com/en-US/SH/job/Auburn/Occupational-Therapy-Clinical-Specialist--Outpatient-Hand-Therapy_R-149928",
+  "title": "Occupational Therapy Clinical Specialist, Outpatient Hand Therapy",
+  "company": "Sutter Health",
+  "location": "Auburn",
+  "remote": null,
+  "salary_min": 100978,
+  "salary_max": 141367,
+  "posted_at": "2026-12-16T00:00:00.000Z",
+  "score": 0,
+  "verdict": {
+   "prefilter": "location \"Auburn\" not CA/remote"
+  },
+  "first_seen_at": "2026-12-17T05:45:41.104Z"
  }
 }
