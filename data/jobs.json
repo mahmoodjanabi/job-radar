@@ -19318,5 +19318,23 @@
    "prefilter": "location \"Auburn\" not CA/remote"
   },
   "first_seen_at": "2026-12-17T05:45:41.104Z"
+ },
+ "55683e6190cff4fbc4b4fe00f6d4bb280e140962": {
+  "id": "55683e6190cff4fbc4b4fe00f6d4bb280e140962",
+  "source": "adzuna",
+  "external_id": "6008542010",
+  "url": "https://www.adzuna.com/land/ad/6008542010?se=hsnTLmX68RGwbfPcJFaBzw&utm_medium=api&utm_source=53549fa7&v=CFB73E62390CF1F5D9AD5DFC3D8F14FAF069EC8A",
+  "title": "HE2DCMPN - Camp Nurse",
+  "company": "The Salvation Army Del Oro Division",
+  "location": "Nevada City, Nevada County",
+  "remote": null,
+  "salary_min": 19232,
+  "salary_max": 19232,
+  "posted_at": "2026-12-17T11:08:49.000Z",
+  "score": 0,
+  "verdict": {
+   "prefilter": "no title/domain keyword"
+  },
+  "first_seen_at": "2026-12-17T22:00:03.484Z"
  }
 }
