@@ -19408,5 +19408,179 @@
    "prefilter": "no title/domain keyword"
   },
   "first_seen_at": "2026-12-18T12:36:39.083Z"
+ },
+ "12746de4a97e33aa26e590de7006cb193119b03f": {
+  "id": "12746de4a97e33aa26e590de7006cb193119b03f",
+  "source": "adzuna",
+  "external_id": "6009660932",
+  "url": "https://www.adzuna.com/land/ad/6009660932?se=3Ohyly378RGfLuwQO5t2CQ&utm_medium=api&utm_source=53549fa7&v=07B70A56BBAB4CC9D592D0E1114E4751971D5AD3",
+  "title": "District Sales Manager, Pelvic Health - Northern California",
+  "company": "Medtronic",
+  "location": "Sacramento, Sacramento County",
+  "remote": null,
+  "salary_min": 172582,
+  "salary_max": 172582,
+  "posted_at": "2026-12-18T08:02:35.000Z",
+  "score": 0,
+  "verdict": {
+   "prefilter": "no title/domain keyword"
+  },
+  "first_seen_at": "2026-12-18T21:55:27.553Z"
+ },
+ "e7bf807d4f9480a4b0f082bdaa6e2b0ca3ee7691": {
+  "id": "e7bf807d4f9480a4b0f082bdaa6e2b0ca3ee7691",
+  "source": "adzuna",
+  "external_id": "6009660934",
+  "url": "https://www.adzuna.com/land/ad/6009660934?se=3Ohyly378RGfLuwQO5t2CQ&utm_medium=api&utm_source=53549fa7&v=0046D8CA8C39AD1010B42431ECC132129231D7AD",
+  "title": "Senior EP Sales Representative (Sacramento)",
+  "company": "Medtronic",
+  "location": "Sacramento, Sacramento County",
+  "remote": null,
+  "salary_min": 81323,
+  "salary_max": 81323,
+  "posted_at": "2026-12-18T08:02:35.000Z",
+  "score": 0,
+  "verdict": {
+   "prefilter": "no title/domain keyword"
+  },
+  "first_seen_at": "2026-12-18T21:55:27.553Z"
+ },
+ "8ec0f6bbcefa000a3612946b2aa3d000398b58f9": {
+  "id": "8ec0f6bbcefa000a3612946b2aa3d000398b58f9",
+  "source": "workday:sutterhealth",
+  "external_id": "R-147437",
+  "url": "https://sutterhealth.wd1.myworkdayjobs.com/en-US/SH/job/Sacramento/Surgical-Technician--Main-Operating-Room_R-147437-1",
+  "title": "Surgical Technician, Main Operating Room",
+  "company": "Sutter Health",
+  "location": "Sacramento",
+  "remote": null,
+  "salary_min": 93038,
+  "salary_max": 130250,
+  "posted_at": "2026-12-18T00:00:00.000Z",
+  "score": 0,
+  "verdict": {
+   "prefilter": "no title/domain keyword"
+  },
+  "first_seen_at": "2026-12-18T21:55:27.553Z"
+ },
+ "2ecf90396afcc2c68682997d2fee8594f68970af": {
+  "id": "2ecf90396afcc2c68682997d2fee8594f68970af",
+  "source": "workday:sutterhealth",
+  "external_id": "R-149859",
+  "url": "https://sutterhealth.wd1.myworkdayjobs.com/en-US/SH/job/Sacramento/Nursing-Assistant--Senior-Care--PACE_R-149859",
+  "title": "Nursing Assistant, Senior Care, PACE",
+  "company": "Sutter Health",
+  "location": "Sacramento",
+  "remote": null,
+  "salary_min": 54350,
+  "salary_max": 76086,
+  "posted_at": "2026-12-18T00:00:00.000Z",
+  "score": 0,
+  "verdict": {
+   "prefilter": "no title/domain keyword"
+  },
+  "first_seen_at": "2026-12-18T21:55:27.553Z"
+ },
+ "9143d766595056b6a257301e9cb701c7b4f3e595": {
+  "id": "9143d766595056b6a257301e9cb701c7b4f3e595",
+  "source": "workday:sutterhealth",
+  "external_id": "R-148724",
+  "url": "https://sutterhealth.wd1.myworkdayjobs.com/en-US/SH/job/Roseville/Unit-Secretary---Nursing-Assistant--Medical---Surgical_R-148724",
+  "title": "Unit Secretary / Nursing Assistant, Medical / Surgical",
+  "company": "Sutter Health",
+  "location": "Roseville",
+  "remote": null,
+  "salary_min": 67226,
+  "salary_max": 81994,
+  "posted_at": "2026-12-18T00:00:00.000Z",
+  "score": 0,
+  "verdict": {
+   "prefilter": "no title/domain keyword"
+  },
+  "first_seen_at": "2026-12-18T21:55:27.553Z"
+ },
+ "9b8e136ce0b78ecfaaa8ef06f66310219bfa79f3": {
+  "id": "9b8e136ce0b78ecfaaa8ef06f66310219bfa79f3",
+  "source": "workday:sutterhealth",
+  "external_id": "R-147113",
+  "url": "https://sutterhealth.wd1.myworkdayjobs.com/en-US/SH/job/Roseville/Surgical-Technician--Inpatient-Operating-Room_R-147113-1",
+  "title": "Surgical Technician, Inpatient Operating Room",
+  "company": "Sutter Health",
+  "location": "Roseville",
+  "remote": null,
+  "salary_min": 92622,
+  "salary_max": 112965,
+  "posted_at": "2026-12-18T00:00:00.000Z",
+  "score": 0,
+  "verdict": {
+   "prefilter": "no title/domain keyword"
+  },
+  "first_seen_at": "2026-12-18T21:55:27.553Z"
+ },
+ "d21cd4564cd1e3def8348124f3c02d2ab23b5c39": {
+  "id": "d21cd4564cd1e3def8348124f3c02d2ab23b5c39",
+  "source": "workday:sutterhealth",
+  "external_id": "R-146716",
+  "url": "https://sutterhealth.wd1.myworkdayjobs.com/en-US/SH/job/Roseville/Unit-Secretary---Nurse-Assistant-_R-146716",
+  "title": "Unit Secretary / Nurse Assistant, Medical Telemetry",
+  "company": "Sutter Health",
+  "location": "Roseville",
+  "remote": null,
+  "salary_min": 59800,
+  "salary_max": 72883,
+  "posted_at": "2026-12-18T00:00:00.000Z",
+  "score": 0,
+  "verdict": {
+   "prefilter": "no title/domain keyword"
+  },
+  "first_seen_at": "2026-12-18T21:55:27.553Z"
+ },
+ "acb26e7b032158e7754242804c01be5a3bb71562": {
+  "id": "acb26e7b032158e7754242804c01be5a3bb71562",
+  "source": "workday:philips",
+  "external_id": "596216",
+  "url": "https://philips.wd3.myworkdayjobs.com/en-US/jobs-and-careers/job/United-States-of-America---Home-Based-United-States/Biomedical-Equipment-Technician--Field--Mullica-Hill--NJ-_596216",
+  "title": "Biomedical Equipment Technician (Field: Mullica Hill, NJ)",
+  "company": "Philips",
+  "location": "United States of America - Home Based, United States",
+  "remote": null,
+  "salary_min": 30000,
+  "salary_max": 46000,
+  "posted_at": "2026-12-16T00:00:00.000Z",
+  "score": 0,
+  "verdict": {
+   "prefilter": "no title/domain keyword"
+  },
+  "first_seen_at": "2026-12-18T21:55:27.553Z"
+ },
+ "850d88bc91012dbd84600139df93d027bfbc998b": {
+  "id": "850d88bc91012dbd84600139df93d027bfbc998b",
+  "source": "workday:philips",
+  "external_id": "588754",
+  "url": "https://philips.wd3.myworkdayjobs.com/en-US/jobs-and-careers/job/United-Kingdom---Remote-Based/Clinical-Specialist_588754-1",
+  "title": "Clinical Specialist",
+  "company": "Philips",
+  "location": "United Kingdom - Remote Based",
+  "remote": null,
+  "salary_min": null,
+  "salary_max": null,
+  "posted_at": "2026-12-16T00:00:00.000Z",
+  "score": 15,
+  "verdict": {
+   "role_fit": "excluded",
+   "work_mode": "remote",
+   "location_ok": false,
+   "salary_ok": false,
+   "salary_note": "£40,460–£63,580 (approx. $51k–$80k USD)",
+   "seniority": "mid",
+   "score": 15,
+   "summary": "Philips Clinical Specialist in sleep/respiratory care—this is a vendor sales-support and bedside training role (UK-based, restricted geography), not healthcare planning/design; salary well below $90k floor and location outside acceptable range.",
+   "concerns": [
+    "UK-based role (not CA-eligible)",
+    "salary max ~$80k USD well below $90k floor",
+    "pure sales/training support, not planning/design"
+   ]
+  },
+  "first_seen_at": "2026-12-18T21:55:27.553Z"
  }
 }
