@@ -19336,5 +19336,59 @@
    "prefilter": "no title/domain keyword"
   },
   "first_seen_at": "2026-12-17T22:00:03.484Z"
+ },
+ "3435360ccff490d3ea2107db78431a820a0a867f": {
+  "id": "3435360ccff490d3ea2107db78431a820a0a867f",
+  "source": "adzuna",
+  "external_id": "6008975794",
+  "url": "https://www.adzuna.com/land/ad/6008975794?se=mPAVuKH68RG7k8S3iYBfmw&utm_medium=api&utm_source=53549fa7&v=AAE69AF35D3ADBCF964A5F8B9B2CCE1A19A8F260",
+  "title": "Utilization Management Nurse 3",
+  "company": "TALENT Software Services",
+  "location": "Mather, Sacramento County",
+  "remote": null,
+  "salary_min": 93600,
+  "salary_max": 104000,
+  "posted_at": "2026-12-17T20:11:18.000Z",
+  "score": 0,
+  "verdict": {
+   "prefilter": "no title/domain keyword"
+  },
+  "first_seen_at": "2026-12-18T05:13:59.023Z"
+ },
+ "5223cd609c6dcae6d00a72bc02b4495e025ae76c": {
+  "id": "5223cd609c6dcae6d00a72bc02b4495e025ae76c",
+  "source": "adzuna",
+  "external_id": "6008262076",
+  "url": "https://www.adzuna.com/land/ad/6008262076?se=mPAVuKH68RG7k8S3iYBfmw&utm_medium=api&utm_source=53549fa7&v=A92A114A96449DE0EE1553B41AD3D68B584655FE",
+  "title": "RWD Data Extract Analyst",
+  "company": "Norstella",
+  "location": "Sacramento, Sacramento County",
+  "remote": null,
+  "salary_min": 107215,
+  "salary_max": 107215,
+  "posted_at": "2026-12-17T08:02:07.000Z",
+  "score": 0,
+  "verdict": {
+   "prefilter": "no title/domain keyword"
+  },
+  "first_seen_at": "2026-12-18T05:13:59.023Z"
+ },
+ "1aac5093e8e9749ce8b38891ea5af552a29fd8c6": {
+  "id": "1aac5093e8e9749ce8b38891ea5af552a29fd8c6",
+  "source": "workday:sutterhealth",
+  "external_id": "R-145550",
+  "url": "https://sutterhealth.wd1.myworkdayjobs.com/en-US/SH/job/Roseville/Surgical-Technician-II_R-145550",
+  "title": "Surgical Technician II",
+  "company": "Sutter Health",
+  "location": "Roseville",
+  "remote": null,
+  "salary_min": 89336,
+  "salary_max": 125050,
+  "posted_at": "2026-12-17T00:00:00.000Z",
+  "score": 0,
+  "verdict": {
+   "prefilter": "no title/domain keyword"
+  },
+  "first_seen_at": "2026-12-18T05:13:59.023Z"
  }
 }
