@@ -19636,5 +19636,41 @@
    "prefilter": "no title/domain keyword"
   },
   "first_seen_at": "2026-12-19T05:03:32.030Z"
+ },
+ "5c75767594244b2fe4be4360d57f3adb9b7f777a": {
+  "id": "5c75767594244b2fe4be4360d57f3adb9b7f777a",
+  "source": "adzuna",
+  "external_id": "6011168643",
+  "url": "https://www.adzuna.com/land/ad/6011168643?se=nuSlYM378RGV-5U-CWbxGA&utm_medium=api&utm_source=53549fa7&v=60B3611383161452A1094AF43E74A0FEA3DD7BC6",
+  "title": "Healthcare Research Scientist",
+  "company": "The Joint Commission",
+  "location": "Sacramento, Sacramento County",
+  "remote": null,
+  "salary_min": 112946,
+  "salary_max": 112946,
+  "posted_at": "2026-12-19T08:08:16.000Z",
+  "score": 0,
+  "verdict": {
+   "prefilter": "no title/domain keyword"
+  },
+  "first_seen_at": "2026-12-19T16:58:24.890Z"
+ },
+ "5f5fd01dd8c9cd52aebb108e0d7f6c8f27f501d3": {
+  "id": "5f5fd01dd8c9cd52aebb108e0d7f6c8f27f501d3",
+  "source": "adzuna",
+  "external_id": "6011161397",
+  "url": "https://www.adzuna.com/land/ad/6011161397?se=WvyTYs378RGfLuwQO5t2CQ&utm_medium=api&utm_source=53549fa7&v=68BE975E162C70D49CCC39A2714231CDF48EA987",
+  "title": "Change Execution Consultant",
+  "company": "Highmark Health",
+  "location": "Sacramento, Sacramento County",
+  "remote": null,
+  "salary_min": 90327,
+  "salary_max": 90327,
+  "posted_at": "2026-12-19T08:01:51.000Z",
+  "score": 0,
+  "verdict": {
+   "prefilter": "no title/domain keyword"
+  },
+  "first_seen_at": "2026-12-19T16:58:24.890Z"
  }
 }
