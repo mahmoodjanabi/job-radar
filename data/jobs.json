@@ -19582,5 +19582,59 @@
    ]
   },
   "first_seen_at": "2026-12-18T21:55:27.553Z"
+ },
+ "8fa1afb6e6fa69be68d3f9bd25b2a5602b84f644": {
+  "id": "8fa1afb6e6fa69be68d3f9bd25b2a5602b84f644",
+  "source": "adzuna",
+  "external_id": "6010542286",
+  "url": "https://www.adzuna.com/land/ad/6010542286?se=YIbaaGn78RGyXvd8pZbabg&utm_medium=api&utm_source=53549fa7&v=307000C62BD38C2B4C7F7AD972239201FE97B1EC",
+  "title": "Healthcare Project Engineer",
+  "company": "Essel",
+  "location": "Sacramento, Sacramento County",
+  "remote": null,
+  "salary_min": 95209,
+  "salary_max": 95209,
+  "posted_at": "2026-12-18T23:09:09.000Z",
+  "score": 0,
+  "verdict": {
+   "prefilter": "no title/domain keyword"
+  },
+  "first_seen_at": "2026-12-19T05:03:32.030Z"
+ },
+ "58482f5d0f7059a48646c1e4076207f2271468f9": {
+  "id": "58482f5d0f7059a48646c1e4076207f2271468f9",
+  "source": "workday:sutterhealth",
+  "external_id": "R-150025",
+  "url": "https://sutterhealth.wd1.myworkdayjobs.com/en-US/SH/job/Roseville/Medical-Assistant-II--Orthopedics_R-150025-1",
+  "title": "Medical Assistant II, Orthopedics",
+  "company": "Sutter Health",
+  "location": "Roseville",
+  "remote": null,
+  "salary_min": 60902,
+  "salary_max": 85259,
+  "posted_at": "2026-12-18T00:00:00.000Z",
+  "score": 0,
+  "verdict": {
+   "prefilter": "no title/domain keyword"
+  },
+  "first_seen_at": "2026-12-19T05:03:32.030Z"
+ },
+ "f35e6932544767fb506a3b0dc83bf5671d7b2afa": {
+  "id": "f35e6932544767fb506a3b0dc83bf5671d7b2afa",
+  "source": "workday:sutterhealth",
+  "external_id": "R-150403",
+  "url": "https://sutterhealth.wd1.myworkdayjobs.com/en-US/SH/job/Sacramento/Transfer---Referral-Specialist-II_R-150403",
+  "title": "Transfer & Referral Specialist II",
+  "company": "Sutter Health",
+  "location": "Sacramento",
+  "remote": true,
+  "salary_min": 58240,
+  "salary_max": 109325,
+  "posted_at": "2026-12-18T00:00:00.000Z",
+  "score": 0,
+  "verdict": {
+   "prefilter": "no title/domain keyword"
+  },
+  "first_seen_at": "2026-12-19T05:03:32.030Z"
  }
 }
