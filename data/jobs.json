@@ -19672,5 +19672,23 @@
    "prefilter": "no title/domain keyword"
   },
   "first_seen_at": "2026-12-19T16:58:24.890Z"
+ },
+ "13f3141574a46e0b40fb334ca9c1de2b213a964e": {
+  "id": "13f3141574a46e0b40fb334ca9c1de2b213a964e",
+  "source": "adzuna",
+  "external_id": "6012162742",
+  "url": "https://www.adzuna.com/details/6012162742?utm_medium=api&utm_source=53549fa7",
+  "title": "Licensed Clinical Social Worker - Adolescent Mental Health Specialist (Remote)",
+  "company": "Golden Dove Psychological and Counseling Center",
+  "location": "Sacramento, Sacramento County",
+  "remote": null,
+  "salary_min": 80000,
+  "salary_max": 100000,
+  "posted_at": "2026-12-20T05:06:27.000Z",
+  "score": 0,
+  "verdict": {
+   "prefilter": "no title/domain keyword"
+  },
+  "first_seen_at": "2026-12-20T12:04:46.059Z"
  }
 }
