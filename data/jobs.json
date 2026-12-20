@@ -19690,5 +19690,41 @@
    "prefilter": "no title/domain keyword"
   },
   "first_seen_at": "2026-12-20T12:04:46.059Z"
+ },
+ "fca0602439bda23a9290b1771da507dfcca442dc": {
+  "id": "fca0602439bda23a9290b1771da507dfcca442dc",
+  "source": "workday:stryker",
+  "external_id": "R578324",
+  "url": "https://stryker.wd1.myworkdayjobs.com/en-US/StrykerCareers/job/Irvine-California/Senior-Electrical-Engineer_R578324",
+  "title": "Senior Electrical Engineer",
+  "company": "Stryker",
+  "location": "Irvine, California",
+  "remote": null,
+  "salary_min": 89400,
+  "salary_max": 148900,
+  "posted_at": "2026-12-14T00:00:00.000Z",
+  "score": 0,
+  "verdict": {
+   "prefilter": "no title/domain keyword"
+  },
+  "first_seen_at": "2026-12-20T21:31:07.858Z"
+ },
+ "0be5d3703426fedab283ed5e6d6b442bb35df43d": {
+  "id": "0be5d3703426fedab283ed5e6d6b442bb35df43d",
+  "source": "workday:stryker",
+  "external_id": "R576698",
+  "url": "https://stryker.wd1.myworkdayjobs.com/en-US/StrykerCareers/job/Irvine-California/Senior-Equipment-Reliability-Engineer_R576698",
+  "title": "Senior Equipment Reliability Engineer",
+  "company": "Stryker",
+  "location": "Irvine, California",
+  "remote": null,
+  "salary_min": 89400,
+  "salary_max": 148900,
+  "posted_at": "2026-12-18T00:00:00.000Z",
+  "score": 0,
+  "verdict": {
+   "prefilter": "no title/domain keyword"
+  },
+  "first_seen_at": "2026-12-20T21:31:07.858Z"
  }
 }
