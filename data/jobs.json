@@ -19726,5 +19726,23 @@
    "prefilter": "no title/domain keyword"
   },
   "first_seen_at": "2026-12-20T21:31:07.858Z"
+ },
+ "e8ebe828842aa56f73aeb1b96fb21b4eb23cff88": {
+  "id": "e8ebe828842aa56f73aeb1b96fb21b4eb23cff88",
+  "source": "adzuna",
+  "external_id": "6015033800",
+  "url": "https://www.adzuna.com/land/ad/6015033800?se=2LZaU__88RGJKaIkFDNdrg&utm_medium=api&utm_source=53549fa7&v=24A093F6BB2F72B3464A05C985369BC90C14B139",
+  "title": "4Th Year Student",
+  "company": "Sacramento Ear, Nose & Throat",
+  "location": "Sacramento, Sacramento County",
+  "remote": null,
+  "salary_min": 68905,
+  "salary_max": 68905,
+  "posted_at": "2026-12-20T23:16:52.000Z",
+  "score": 0,
+  "verdict": {
+   "prefilter": "no title/domain keyword"
+  },
+  "first_seen_at": "2026-12-21T05:28:52.212Z"
  }
 }
