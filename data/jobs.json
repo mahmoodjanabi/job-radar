@@ -19798,5 +19798,95 @@
    "prefilter": "no title/domain keyword"
   },
   "first_seen_at": "2026-12-21T15:02:09.688Z"
+ },
+ "f98fa5d145e19e8044a6a04c5a3d4dd25e26c52c": {
+  "id": "f98fa5d145e19e8044a6a04c5a3d4dd25e26c52c",
+  "source": "adzuna",
+  "external_id": "6016507219",
+  "url": "https://www.adzuna.com/land/ad/6016507219?se=wuzKKg_-8RGyMagwGNGV9w&utm_medium=api&utm_source=53549fa7&v=3A6C3204436C0F88B40C8F2B6F314BE97A28E059",
+  "title": "Hospice Care Consultant",
+  "company": "Snowline Hospice of El Dorado",
+  "location": "Rancho Cordova, Sacramento County",
+  "remote": null,
+  "salary_min": 90000,
+  "salary_max": 115000,
+  "posted_at": "2026-12-21T22:30:14.000Z",
+  "score": 0,
+  "verdict": {
+   "prefilter": "no title/domain keyword"
+  },
+  "first_seen_at": "2026-12-22T13:54:26.397Z"
+ },
+ "5630c4c013781bdc95b70af31ef76f051a641cf0": {
+  "id": "5630c4c013781bdc95b70af31ef76f051a641cf0",
+  "source": "adzuna",
+  "external_id": "6016410551",
+  "url": "https://www.adzuna.com/details/6016410551?utm_medium=api&utm_source=53549fa7",
+  "title": "Care Consultant",
+  "company": "Snowline Hospice of El Dorado",
+  "location": "Rancho Cordova, Sacramento County",
+  "remote": null,
+  "salary_min": 90000,
+  "salary_max": 115000,
+  "posted_at": "2026-12-21T20:04:12.000Z",
+  "score": 0,
+  "verdict": {
+   "prefilter": "no title/domain keyword"
+  },
+  "first_seen_at": "2026-12-22T13:54:26.397Z"
+ },
+ "cf8a2b3af2e6e44aea4493713c40e7c6ce793245": {
+  "id": "cf8a2b3af2e6e44aea4493713c40e7c6ce793245",
+  "source": "adzuna",
+  "external_id": "6017154775",
+  "url": "https://www.adzuna.com/land/ad/6017154775?se=lJQjKw_-8RGnXsKDd3zf8A&utm_medium=api&utm_source=53549fa7&v=D15486607BECCA840E2BD708B4F1766AB12EFB99",
+  "title": "Senior Mechanical Engineer - Buildings",
+  "company": "WSP USA",
+  "location": "Roseville, Placer County",
+  "remote": null,
+  "salary_min": 137273,
+  "salary_max": 137273,
+  "posted_at": "2026-12-22T08:17:53.000Z",
+  "score": 0,
+  "verdict": {
+   "prefilter": "no title/domain keyword"
+  },
+  "first_seen_at": "2026-12-22T13:54:26.397Z"
+ },
+ "44ca0efbe7a082bb91a3fc98208643be61b49933": {
+  "id": "44ca0efbe7a082bb91a3fc98208643be61b49933",
+  "source": "adzuna",
+  "external_id": "6017154707",
+  "url": "https://www.adzuna.com/land/ad/6017154707?se=lJQjKw_-8RGnXsKDd3zf8A&utm_medium=api&utm_source=53549fa7&v=B39DDCED99162F257A656741BDFAAF32FABCAF72",
+  "title": "Assistant Vice President, Mechanical Engineer - Buildings",
+  "company": "WSP USA",
+  "location": "Roseville, Placer County",
+  "remote": null,
+  "salary_min": 184451,
+  "salary_max": 184451,
+  "posted_at": "2026-12-22T08:17:53.000Z",
+  "score": 0,
+  "verdict": {
+   "prefilter": "no title/domain keyword"
+  },
+  "first_seen_at": "2026-12-22T13:54:26.397Z"
+ },
+ "34b8a4116b58c37a7cdf1b960aed2ec856da5adc": {
+  "id": "34b8a4116b58c37a7cdf1b960aed2ec856da5adc",
+  "source": "adzuna",
+  "external_id": "6016656728",
+  "url": "https://www.adzuna.com/land/ad/6016656728?se=0hOTKw_-8RGJROfkun7NGw&utm_medium=api&utm_source=53549fa7&v=221D79457AF4798963CD98EB418E77EFD9AFE85C",
+  "title": "NP / Cardiology - Interventional / California / Locum tenens / Locums NP-Interventional Cardiology Job in Arkansas Job",
+  "company": "Hayman Daugherty Associates, Inc",
+  "location": "Union Hill, Nevada County",
+  "remote": null,
+  "salary_min": 243475,
+  "salary_max": 243475,
+  "posted_at": "2026-12-22T01:29:43.000Z",
+  "score": 0,
+  "verdict": {
+   "prefilter": "no title/domain keyword"
+  },
+  "first_seen_at": "2026-12-22T13:54:26.397Z"
  }
 }
