@@ -19906,5 +19906,59 @@
    "prefilter": "no title/domain keyword"
   },
   "first_seen_at": "2026-12-23T05:54:49.102Z"
+ },
+ "a91347c82af1b18fbd32e3f2d40c5caf8e091100": {
+  "id": "a91347c82af1b18fbd32e3f2d40c5caf8e091100",
+  "source": "adzuna",
+  "external_id": "6018319978",
+  "url": "https://www.adzuna.com/land/ad/6018319978?se=wpxBRtb-8RG3Xv1nzT0zmw&utm_medium=api&utm_source=53549fa7&v=F2057B42170E5602D848FF10540C670CDDDB098F",
+  "title": "Associate Software Engineer",
+  "company": "Highmark Health",
+  "location": "Sacramento, Sacramento County",
+  "remote": null,
+  "salary_min": 97103,
+  "salary_max": 97103,
+  "posted_at": "2026-12-23T08:02:52.000Z",
+  "score": 0,
+  "verdict": {
+   "prefilter": "no title/domain keyword"
+  },
+  "first_seen_at": "2026-12-23T13:39:46.952Z"
+ },
+ "a1e09788b480b007d8291a57e2cb0a65f914407a": {
+  "id": "a1e09788b480b007d8291a57e2cb0a65f914407a",
+  "source": "adzuna",
+  "external_id": "6018102219",
+  "url": "https://www.adzuna.com/details/6018102219?utm_medium=api&utm_source=53549fa7",
+  "title": "Outpatient Orthopedic Physical Therapist - Rancho Cordova, CA",
+  "company": "Firepower Rehab & Therapy Clinic",
+  "location": "Rancho Cordova, Sacramento County",
+  "remote": null,
+  "salary_min": 90000,
+  "salary_max": 110000,
+  "posted_at": "2026-12-23T05:19:58.000Z",
+  "score": 0,
+  "verdict": {
+   "prefilter": "no title/domain keyword"
+  },
+  "first_seen_at": "2026-12-23T13:39:46.952Z"
+ },
+ "56a82bdc323eede79faa233580ddb291147f59cf": {
+  "id": "56a82bdc323eede79faa233580ddb291147f59cf",
+  "source": "adzuna",
+  "external_id": "6018319331",
+  "url": "https://www.adzuna.com/land/ad/6018319331?se=IH15SNb-8RGJTcE0e2tVDQ&utm_medium=api&utm_source=53549fa7&v=98A7EE529BF029A15572EB831A00A44F12667077",
+  "title": "Junior Project Manager",
+  "company": "Eliassen Group",
+  "location": "Sacramento, Sacramento County",
+  "remote": null,
+  "salary_min": 78096,
+  "salary_max": 78096,
+  "posted_at": "2026-12-23T08:01:28.000Z",
+  "score": 0,
+  "verdict": {
+   "prefilter": "salary max 78096 < floor"
+  },
+  "first_seen_at": "2026-12-23T13:39:46.952Z"
  }
 }
