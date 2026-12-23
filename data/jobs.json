@@ -19888,5 +19888,23 @@
    "prefilter": "no title/domain keyword"
   },
   "first_seen_at": "2026-12-22T13:54:26.397Z"
+ },
+ "6c351894b3807915089e2de92e7fd7a86369664c": {
+  "id": "6c351894b3807915089e2de92e7fd7a86369664c",
+  "source": "workday:sutterhealth",
+  "external_id": "R-148386",
+  "url": "https://sutterhealth.wd1.myworkdayjobs.com/en-US/SH/job/Roseville/Cardiac-Sonographer_R-148386",
+  "title": "Cardiac Sonographer",
+  "company": "Sutter Health",
+  "location": "Roseville",
+  "remote": null,
+  "salary_min": 126131,
+  "salary_max": 153795,
+  "posted_at": "2026-12-22T00:00:00.000Z",
+  "score": 0,
+  "verdict": {
+   "prefilter": "no title/domain keyword"
+  },
+  "first_seen_at": "2026-12-23T05:54:49.102Z"
  }
 }
