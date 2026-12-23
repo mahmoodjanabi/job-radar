@@ -19960,5 +19960,23 @@
    "prefilter": "salary max 78096 < floor"
   },
   "first_seen_at": "2026-12-23T13:39:46.952Z"
+ },
+ "fd7987614ad59fd9aa765ff1c1946d552e418778": {
+  "id": "fd7987614ad59fd9aa765ff1c1946d552e418778",
+  "source": "workday:sutterhealth",
+  "external_id": "R-149531",
+  "url": "https://sutterhealth.wd1.myworkdayjobs.com/en-US/SH/job/Roseville/Unit-Secretary---Nurse-Assistant--Surgical-Acute_R-149531-1",
+  "title": "Unit Secretary / Nurse Assistant, Surgical Acute",
+  "company": "Sutter Health",
+  "location": "Roseville",
+  "remote": null,
+  "salary_min": 67226,
+  "salary_max": 81994,
+  "posted_at": "2026-12-23T00:00:00.000Z",
+  "score": 0,
+  "verdict": {
+   "prefilter": "no title/domain keyword"
+  },
+  "first_seen_at": "2026-12-23T22:53:15.809Z"
  }
 }
