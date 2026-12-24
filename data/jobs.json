@@ -19978,5 +19978,59 @@
    "prefilter": "no title/domain keyword"
   },
   "first_seen_at": "2026-12-23T22:53:15.809Z"
+ },
+ "19d88dd0b1fb567488bbb16c59533dc75b4e9b47": {
+  "id": "19d88dd0b1fb567488bbb16c59533dc75b4e9b47",
+  "source": "adzuna",
+  "external_id": "6019881570",
+  "url": "https://www.adzuna.com/land/ad/6019881570?se=KCC0LqD_8RGZYdK6z4Ms1g&utm_medium=api&utm_source=53549fa7&v=2FDCE4A7B4A6A9EE4AB052B4D77636A93EFE006D",
+  "title": "Consultant, RFP Management",
+  "company": "Cardinal Health",
+  "location": "Sacramento, Sacramento County",
+  "remote": null,
+  "salary_min": 98305,
+  "salary_max": 98305,
+  "posted_at": "2026-12-24T08:07:21.000Z",
+  "score": 0,
+  "verdict": {
+   "prefilter": "no title/domain keyword"
+  },
+  "first_seen_at": "2026-12-24T13:45:20.676Z"
+ },
+ "874e928bbe50280c1a0ea9a7719f1acc5b08bea5": {
+  "id": "874e928bbe50280c1a0ea9a7719f1acc5b08bea5",
+  "source": "workday:sutterhealth",
+  "external_id": "R-150201",
+  "url": "https://sutterhealth.wd1.myworkdayjobs.com/en-US/SH/job/Roseville/Medical-Laboratory-Technician_R-150201",
+  "title": "Medical Laboratory Technician",
+  "company": "Sutter Health",
+  "location": "Roseville",
+  "remote": null,
+  "salary_min": 99902,
+  "salary_max": 139838,
+  "posted_at": "2026-12-23T00:00:00.000Z",
+  "score": 0,
+  "verdict": {
+   "prefilter": "no title/domain keyword"
+  },
+  "first_seen_at": "2026-12-24T13:45:20.676Z"
+ },
+ "4362a3dac1a6de639d1adcf5a330e44f827c2993": {
+  "id": "4362a3dac1a6de639d1adcf5a330e44f827c2993",
+  "source": "workday:sutterhealth",
+  "external_id": "R-150219",
+  "url": "https://sutterhealth.wd1.myworkdayjobs.com/en-US/SH/job/Roseville/Medical-Laboratory-Technician_R-150219",
+  "title": "Medical Laboratory Technician",
+  "company": "Sutter Health",
+  "location": "Roseville",
+  "remote": null,
+  "salary_min": 99902,
+  "salary_max": 139838,
+  "posted_at": "2026-12-23T00:00:00.000Z",
+  "score": 0,
+  "verdict": {
+   "prefilter": "no title/domain keyword"
+  },
+  "first_seen_at": "2026-12-24T13:45:20.676Z"
  }
 }
