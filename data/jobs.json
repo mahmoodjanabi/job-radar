@@ -20032,5 +20032,23 @@
    "prefilter": "no title/domain keyword"
   },
   "first_seen_at": "2026-12-24T13:45:20.676Z"
+ },
+ "6c17e9b56b56c1dab8796cce6657fcf2ef670afa": {
+  "id": "6c17e9b56b56c1dab8796cce6657fcf2ef670afa",
+  "source": "workday:sutterhealth",
+  "external_id": "R-150812",
+  "url": "https://sutterhealth.wd1.myworkdayjobs.com/en-US/SH/job/Sacramento/Senior-Director--Enterprise-Workforce-Policy--Governance---Transformation_R-150812",
+  "title": "Senior Director, Enterprise Workforce Policy, Governance & Transformation",
+  "company": "Sutter Health",
+  "location": "Sacramento",
+  "remote": null,
+  "salary_min": 200096,
+  "salary_max": 320153,
+  "posted_at": "2026-12-24T00:00:00.000Z",
+  "score": 0,
+  "verdict": {
+   "prefilter": "no title/domain keyword"
+  },
+  "first_seen_at": "2026-12-25T13:39:18.531Z"
  }
 }
