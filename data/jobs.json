@@ -20050,5 +20050,23 @@
    "prefilter": "no title/domain keyword"
   },
   "first_seen_at": "2026-12-25T13:39:18.531Z"
+ },
+ "d9afd78cd8796e5d01cd6a47bc20ce0295ebbb3d": {
+  "id": "d9afd78cd8796e5d01cd6a47bc20ce0295ebbb3d",
+  "source": "adzuna",
+  "external_id": "6021708844",
+  "url": "https://www.adzuna.com/details/6021708844?utm_medium=api&utm_source=53549fa7",
+  "title": "Full-Time Orthopedic Physical Therapist at Revive Motion Clinic",
+  "company": "Revive Motion Clinic",
+  "location": "Sacramento, Sacramento County",
+  "remote": null,
+  "salary_min": 100000,
+  "salary_max": 120000,
+  "posted_at": "2026-12-26T05:22:46.000Z",
+  "score": 0,
+  "verdict": {
+   "prefilter": "no title/domain keyword"
+  },
+  "first_seen_at": "2026-12-26T12:55:53.046Z"
  }
 }
