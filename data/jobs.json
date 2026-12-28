@@ -20068,5 +20068,23 @@
    "prefilter": "no title/domain keyword"
   },
   "first_seen_at": "2026-12-26T12:55:53.046Z"
+ },
+ "1848c5e2b7e62cf63339c30315deeedcd7aa4207": {
+  "id": "1848c5e2b7e62cf63339c30315deeedcd7aa4207",
+  "source": "adzuna",
+  "external_id": "6023677719",
+  "url": "https://www.adzuna.com/details/6023677719?utm_medium=api&utm_source=53549fa7",
+  "title": "Senior Software Engineer",
+  "company": "Everforth, Cybercoders",
+  "location": "Florin, Sacramento County",
+  "remote": null,
+  "salary_min": 223738,
+  "salary_max": 223738,
+  "posted_at": "2026-12-28T10:30:25.000Z",
+  "score": 0,
+  "verdict": {
+   "prefilter": "no title/domain keyword"
+  },
+  "first_seen_at": "2026-12-28T16:39:02.931Z"
  }
 }
