@@ -1,58 +1,4 @@
 {
- "29096bd12859a54d5c33ea6fcedb73f8e75e84f0": {
-  "id": "29096bd12859a54d5c33ea6fcedb73f8e75e84f0",
-  "source": "adzuna",
-  "external_id": "5909213867",
-  "url": "https://www.adzuna.com/land/ad/5909213867?se=enTjRum-8RG-ZIwkc6cYlg&utm_medium=api&utm_source=53549fa7&v=671CB680B0DC151DE24E5FB027AE9F1198E1C969",
-  "title": "Operations Specialist, Associate",
-  "company": "Blue Shield of California",
-  "location": "Rancho Cordova, Sacramento County",
-  "remote": null,
-  "salary_min": 59158,
-  "salary_max": 59158,
-  "posted_at": "2026-10-02T21:55:18.000Z",
-  "score": 0,
-  "verdict": {
-   "prefilter": "no title/domain keyword"
-  },
-  "first_seen_at": "2026-10-03T05:14:37.904Z"
- },
- "2554e35bd88acc58531f339438810fb61ef2777d": {
-  "id": "2554e35bd88acc58531f339438810fb61ef2777d",
-  "source": "adzuna",
-  "external_id": "5908885112",
-  "url": "https://www.adzuna.com/details/5908885112?utm_medium=api&utm_source=53549fa7",
-  "title": "RN - New Grad",
-  "company": "Maxim Healthcare Services",
-  "location": "Roseville, Placer County",
-  "remote": null,
-  "salary_min": 75155,
-  "salary_max": 75155,
-  "posted_at": "2026-10-02T18:46:29.000Z",
-  "score": 0,
-  "verdict": {
-   "prefilter": "no title/domain keyword"
-  },
-  "first_seen_at": "2026-10-03T05:14:37.904Z"
- },
- "33801243f877dfbda1522e568d0da6b34cd07521": {
-  "id": "33801243f877dfbda1522e568d0da6b34cd07521",
-  "source": "adzuna",
-  "external_id": "5908968003",
-  "url": "https://www.adzuna.com/land/ad/5908968003?se=qkA8R-m-8RG-ZIwkc6cYlg&utm_medium=api&utm_source=53549fa7&v=FEBF59867973193546C536BE4D556650D9814036",
-  "title": "Business Analyst, Senior",
-  "company": "Blue Shield of California",
-  "location": "Kettleman, San Joaquin County",
-  "remote": null,
-  "salary_min": 96952,
-  "salary_max": 96952,
-  "posted_at": "2026-10-02T19:21:30.000Z",
-  "score": 0,
-  "verdict": {
-   "prefilter": "no title/domain keyword"
-  },
-  "first_seen_at": "2026-10-03T05:14:37.904Z"
- },
  "8f7a5c1d2dc2a85d90fe9554f51bb4e396ede85e": {
   "id": "8f7a5c1d2dc2a85d90fe9554f51bb4e396ede85e",
   "source": "adzuna",
@@ -18099,5 +18045,77 @@
    "prefilter": "no title/domain keyword"
   },
   "first_seen_at": "2026-12-31T23:30:38.833Z"
+ },
+ "f1f33c879a518a8c31968b24987eb5f13dacd99b": {
+  "id": "f1f33c879a518a8c31968b24987eb5f13dacd99b",
+  "source": "workday:sutterhealth",
+  "external_id": "R-149695",
+  "url": "https://sutterhealth.wd1.myworkdayjobs.com/en-US/SH/job/Sacramento/Diet-Assistant-II_R-149695",
+  "title": "Diet Assistant II",
+  "company": "Sutter Health",
+  "location": "Sacramento",
+  "remote": null,
+  "salary_min": 63814,
+  "salary_max": 89336,
+  "posted_at": "2026-12-31T00:00:00.000Z",
+  "score": 0,
+  "verdict": {
+   "prefilter": "no title/domain keyword"
+  },
+  "first_seen_at": "2027-01-01T06:45:26.305Z"
+ },
+ "4ff784d4afc48bf8e6053df26dbcbf0c176c6f3f": {
+  "id": "4ff784d4afc48bf8e6053df26dbcbf0c176c6f3f",
+  "source": "workday:sutterhealth",
+  "external_id": "R-150928",
+  "url": "https://sutterhealth.wd1.myworkdayjobs.com/en-US/SH/job/Auburn/Unit-Secretary-Nursing-Assistant--Surgical-Acute_R-150928",
+  "title": "Unit Secretary/Nursing Assistant, Surgical Acute",
+  "company": "Sutter Health",
+  "location": "Auburn",
+  "remote": null,
+  "salary_min": 62650,
+  "salary_max": 76294,
+  "posted_at": "2026-12-31T00:00:00.000Z",
+  "score": 0,
+  "verdict": {
+   "prefilter": "no title/domain keyword"
+  },
+  "first_seen_at": "2027-01-01T06:45:26.305Z"
+ },
+ "aafc720bfb406427e357ea8584663d9b54a9d89b": {
+  "id": "aafc720bfb406427e357ea8584663d9b54a9d89b",
+  "source": "workday:sutterhealth",
+  "external_id": "R-150931",
+  "url": "https://sutterhealth.wd1.myworkdayjobs.com/en-US/SH/job/Auburn/Unit-Secretary--Nursing-Assistant--Surgical-Acute_R-150931-1",
+  "title": "Unit Secretary/ Nursing Assistant, Surgical Acute",
+  "company": "Sutter Health",
+  "location": "Auburn",
+  "remote": null,
+  "salary_min": 62650,
+  "salary_max": 76294,
+  "posted_at": "2026-12-31T00:00:00.000Z",
+  "score": 0,
+  "verdict": {
+   "prefilter": "no title/domain keyword"
+  },
+  "first_seen_at": "2027-01-01T06:45:26.305Z"
+ },
+ "904c7d748b9679a1f8673f60a48a263c1cafba65": {
+  "id": "904c7d748b9679a1f8673f60a48a263c1cafba65",
+  "source": "workday:sutterhealth",
+  "external_id": "R-150864",
+  "url": "https://sutterhealth.wd1.myworkdayjobs.com/en-US/SH/job/Roseville/Emergency-Room-Technician_R-150864",
+  "title": "Emergency Room Technician",
+  "company": "Sutter Health",
+  "location": "Roseville",
+  "remote": null,
+  "salary_min": 71781,
+  "salary_max": 87443,
+  "posted_at": "2026-12-31T00:00:00.000Z",
+  "score": 0,
+  "verdict": {
+   "prefilter": "no title/domain keyword"
+  },
+  "first_seen_at": "2027-01-01T06:45:26.305Z"
  }
 }
